@@ -1,0 +1,3061 @@
+[
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Antropónimos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-001"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Antropónimos: Nombres de pila sin artículo",
+    "examples": [
+      "María",
+      "Antonio"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-002"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Antropónimos: Hipocorísticos y diminutivos (José), (Francisco), (Consuelo), (Dolores) (Rosario), (Isabel), (Luis), (Francisco)",
+    "examples": [
+      "Pepe",
+      "Paco",
+      "Chelo",
+      "Lola",
+      "Chayo",
+      "Chava",
+      "Güicho",
+      "Pancho"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-003"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Antropónimos: Apellidos sin artículo",
+    "examples": [
+      "Fernández",
+      "González"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-004"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Formas de tratamiento",
+    "examples": [
+      "el Sr. Fernández",
+      "(Don) Fernando"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-005"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Formas de tratamiento: y + nombre / apellido sin connotación despreciativa. Uso exclusivo con sustantivo para ciertos estratos sociales",
+    "examples": [
+      "Don",
+      "doña"
+    ],
+    "regional_variants": [
+      "Ecuador y Colombia"
+    ],
+    "id": "gram-a1-006"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Formas de tratamiento",
+    "examples": [
+      "Su merced"
+    ],
+    "regional_variants": [
+      "República Dominicana"
+    ],
+    "id": "gram-a1-007"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Topónimos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-008"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Topónimos: Países sin artículo",
+    "examples": [
+      "España",
+      "Italia"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-009"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Topónimos: Excepción:",
+    "examples": [
+      "El Salvador"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-010"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Topónimos: Ciudades y localidades",
+    "examples": [
+      "Madrid",
+      "París",
+      "Alcalá de Henares"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-011"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres comunes",
+    "description": "Nombres de periodos temporales",
+    "examples": [
+      "mediodía",
+      "tarde",
+      "noche"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-012"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Masculino en y femenino en",
+    "examples": [
+      "o",
+      "a",
+      "amigo",
+      "vecino",
+      "libro",
+      "amiga",
+      "vecina",
+      "casa"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-013"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Masculino / femenino",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-014"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Masculino / femenino: Vocales que no sean /",
+    "examples": [
+      "o",
+      "a",
+      "el peine",
+      "la muerte"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-015"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Masculino / femenino: Consonante",
+    "examples": [
+      "el árbol",
+      "la catedral",
+      "la solución",
+      "el corazón"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-016"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Femenino en",
+    "examples": [
+      "o"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-017"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Femenino en: Procedente de una abreviación",
+    "examples": [
+      "la moto / motocicleta",
+      "la foto / fotografía",
+      "la radio / radiodifusión"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-018"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Heteronimia",
+    "examples": [
+      "el padre / la madre",
+      "el hombre / la mujer"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-019"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Terminación en vocal: plural",
+    "examples": [
+      "s",
+      "mesa / mesas",
+      "libro / libros"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-020"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Terminación en consonante: plural, tenedor / tenedores",
+    "examples": [
+      "es",
+      "árbol / árboles",
+      "pared / paredes",
+      "tenedor /\n                tenedores"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-021"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Terminación en . Monosílabos o sustantivos de acentuación aguda: plural",
+    "examples": [
+      "s",
+      "es",
+      "país / países"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-022"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Significado del plural",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-023"
+  },
+  {
+    "level": "A1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Significado del plural: Suma de individuos iguales: a + a +... + a",
+    "examples": [
+      "el coche / los coches"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-024"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivos calificativos",
+    "description": "Función de complemento del nombre",
+    "examples": [
+      "el chico guapo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-025"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivos calificativos",
+    "description": "Función de atributo",
+    "examples": [
+      "El chico es guapo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-026"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivos calificativos",
+    "description": "Incompatibilidad con posesivos",
+    "examples": [
+      "*mi guapo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-027"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivos relacionales",
+    "description": "Gentilicios muy frecuentes",
+    "examples": [
+      "español",
+      "francés",
+      "japonés"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-028"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "El género del adjetivo",
+    "topic": "",
+    "description": "Masculino en y femenino en",
+    "examples": [
+      "o",
+      "a",
+      "alto / alta"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-029"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "El género del adjetivo",
+    "topic": "",
+    "description": "Masculino terminado en consonante y femenino terminado en : gentilicios",
+    "examples": [
+      "a",
+      "español / española",
+      "francés / francesa"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-030"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "El género del adjetivo",
+    "topic": "",
+    "description": "Terminados en consonante",
+    "examples": [
+      "difícil",
+      "fácil"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-031"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "El género del adjetivo",
+    "topic": "",
+    "description": "Gentilicios",
+    "examples": [
+      "marroquí",
+      "hindú"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-032"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "El número del adjetivo",
+    "topic": "",
+    "description": "Terminados en vocal: plural",
+    "examples": [
+      "s",
+      "alto / altos",
+      "española / españolas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-033"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "El número del adjetivo",
+    "topic": "",
+    "description": "Terminados en consonante: plural",
+    "examples": [
+      "es",
+      "fácil / fáciles"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-034"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "Posición postnominal",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-035"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "Posición postnominal: Adjetivos especificativos o restrictivos",
+    "examples": [
+      "un chico guapo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-036"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Positivo",
+    "examples": [
+      "un chico guapo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-037"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Superlativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-038"
+  },
+  {
+    "level": "A1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Superlativo absoluto con adverbio",
+    "examples": [
+      "muy",
+      "muy guapo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-039"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-040"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Forma: Paradigma regur: , la",
+    "examples": [
+      "el",
+      "la",
+      "los",
+      "las"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-041"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Formas contractas:",
+    "examples": [
+      "al",
+      "del"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-042"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-043"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas al tipo de sustantivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-044"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Ausencia con nombre propio de persona: regla general",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-045"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la presencia de otros determinantes",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-046"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la presencia de otros determinantes: Primera posición del SN",
+    "examples": [
+      "la otra chica / *otra la chica"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-047"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la presencia de otros determinantes: Imposibilidad de aparición de posesivos y demostrativos prenominales",
+    "examples": [
+      "*el este libro / *la mi hermana"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-048"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-049"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición sintáctica: Obligatorio con sustantivo sujeto en construcciones con el verbo .",
+    "examples": [
+      "gustar",
+      "Me gusta la paella"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-050"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición sintáctica: Incompatibilidad general con el verbo haber .",
+    "examples": [
+      "*Ahí hay la mesa"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-051"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición sintáctica: Compatibilidad con el verbo .",
+    "examples": [
+      "estar",
+      "Ahí está la mesa"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-052"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición sintáctica: Incompatibilidad con el verbo .",
+    "examples": [
+      "saber",
+      "Sabe * el ruso / *la filosofía"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-053"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-054"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Forma: Paradigma regular:",
+    "examples": [
+      "un",
+      "una",
+      "unos",
+      "unas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-055"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-056"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Valores / significado: Significado básico: indefinición. Primera mención (referentes nuevos) .",
+    "examples": [
+      "Tengo un libro"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-057"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-058"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas al tipo de sustantivo. Incompatibilidad general con los nombres propios",
+    "examples": [
+      "*un Javier",
+      "*una España",
+      "*unos Correos"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-059"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas a otros componentes del SN. Incompatibilidad con demostrativos, numerales e indefinidos",
+    "examples": [
+      "*este un amigo",
+      "*un otro amigo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-060"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Incompatibilidad con el verbo .",
+    "examples": [
+      "gustar",
+      "*Me gusta paella"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-061"
+  },
+  {
+    "level": "A1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Compatibilidad general con el verbo impersonal .",
+    "examples": [
+      "haber",
+      "Hay árboles en la plaza",
+      "No hay leche en la nevera"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-062"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-063"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Forma: Paradigma del masculino y del femenino singular y plural",
+    "examples": [
+      "este, esta, estos, estas",
+      "ese, esa, esos, esas",
+      "aquel, aquella, aquellos, aquellas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-064"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Forma del neutro singular Posición inicial con verbos copulativos ( , )",
+    "examples": [
+      "esto, eso, aquello",
+      "ser",
+      "estar",
+      "Eso es un libro."
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-065"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-066"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: Deíctico espacial",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-067"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: Deíctico espacial: Cercanía respecto al hablante y al oyente",
+    "examples": [
+      "este libro"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-068"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: Deíctico espacial: Lejanía del hablante y del oyente",
+    "examples": [
+      "ese libro",
+      "aquel árbol"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-069"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: El referente es un objeto desconocido",
+    "examples": [
+      "¿Qué es eso?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-070"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-071"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Distribución sintáctica: Posición del demostrativo: delante del sustantivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-072"
+  },
+  {
+    "level": "A1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Distribución sintáctica: Incompatibilidad con el artículo",
+    "examples": [
+      "*el este"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-073"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-074"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Formas átonas. Un poseedor. Variación de número",
+    "examples": [
+      "mi",
+      "mis",
+      "tu",
+      "tus",
+      "su",
+      "sus",
+      "mi libro / mis libros"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-075"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Formas tónicas y átonas. Varios poseedores",
+    "examples": [
+      "nuestro/a/os/as, vuestro/a/os/as, su/sus"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-076"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Formas tónicas y átonas. Varios poseedores: Variación de género y número con formas tónicas de varios poseedores , nuestra llave / nuestras llaves",
+    "examples": [
+      "nuestro libro / nuestros libros",
+      "nuestra llave\n                        / nuestras llaves"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-077"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Formas tónicas y átonas. Varios poseedores: Coincidencia formal de las formas átonas de 3.ª persona de singular y plural [de él / de ella / de ellos / de ellas]",
+    "examples": [
+      "su casa"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-078"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-079"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica: Posición inicial de la forma átona",
+    "examples": [
+      "mi libro / *libro mi",
+      "mi camisa roja"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-080"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica: Incapacidad para aparecer solo en formas átonas .",
+    "examples": [
+      "¿De quién es este libro?",
+      "*Mi. / *Este libro es mi"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-081"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica: Incompatibilidad con adjetivos y con artículo en formas átonas",
+    "examples": [
+      "*mi interesante",
+      "*la mi amiga"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-082"
+  },
+  {
+    "level": "A1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica: Incompatibilidad con el verbo .",
+    "examples": [
+      "haber",
+      "*Hay mis amigos"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-083"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-084"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales: Cardinales",
+    "examples": [
+      "dos",
+      "catorce",
+      "trescientos",
+      "quince mil"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-085"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales: Cardinales: Variación de género y de número ,",
+    "examples": [
+      "doscientas personas",
+      "doscientos euros"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-086"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales: Ordinales, hasta 10.º",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-087"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales: Ordinales, hasta 10.º: Variación de género",
+    "examples": [
+      "primero / primera",
+      "segundo / segunda"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-088"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-089"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos",
+    "examples": [
+      "Poco",
+      "mucho"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-090"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos: Variación de género y número . .",
+    "examples": [
+      "Hace mucho calor",
+      "Tengo muchos amigos",
+      "Bastante"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-091"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos: Variación de número . .",
+    "examples": [
+      "Hay bastante dinero",
+      "Tenemos bastantes problemas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-092"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores focales o presuposicionales",
+    "topic": "",
+    "description": "Incluyentes",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-093"
+  },
+  {
+    "level": "A1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores focales o presuposicionales",
+    "topic": "",
+    "description": "Incluyentes: . .",
+    "examples": [
+      "También",
+      "tampoco",
+      "Yo también soy alemán",
+      "Yo tampoco voy"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-094"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-095"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Forma: Paradigma de las tres personas gramaticales",
+    "examples": [
+      "yo",
+      "tú",
+      "él",
+      "nosotros",
+      "vosotros",
+      "ellos"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-096"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Forma: Variación de género: 3.ª persona de singular y de plural; 1.ª y 2.ª personas de plural",
+    "examples": [
+      "él / ella",
+      "ellos / ellas",
+      "nosotros / nosotras",
+      "vosotros / vosotras"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-097"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "[Zonas eantes de Hispanoamérica] Forma vos para 2.ª persona del singular. Coexistencia del tuteo con mayor o menor alternancia de formas con el voseo",
+    "examples": [
+      "vos"
+    ],
+    "regional_variants": [
+      "Zonas voseantes de Hispanoamérica"
+    ],
+    "id": "gram-a1-098"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Forma: Uso exclusivo del tuteo",
+    "examples": [],
+    "regional_variants": [
+      "México, excepto Chiapas, y El Caribe"
+    ],
+    "id": "gram-a1-099"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Forma: La forma Uso exclusivo de la forma ustedes para la 2.ª persona del plural. Ausencia de las formas",
+    "examples": [
+      "usted / ustedes",
+      "vosotros / as"
+    ],
+    "regional_variants": [
+      "Hispanoamérica, España: variedades meridionales y Canarias"
+    ],
+    "id": "gram-a1-100"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-101"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Ausencia. Norma general: sujeto innecesario o inaceptable (relación temática con el predicado) . Tendencia a utilizar sujetos pronominales .",
+    "examples": [
+      "Estudio español",
+      "Yo estudio español"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-102"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Presencia con valor de contraste",
+    "examples": [
+      "Yo soy Clara, ¿y tú?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-103"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Ausencia en oraciones impersonales con sujeto expletivo: verbo .",
+    "examples": [
+      "haber",
+      "Hay mucha gente"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-104"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-105"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado: Referente (+ humano). Uso del demostrativo para referirse a cosas . / .",
+    "examples": [
+      "Hay una ventana. Esta (ventana) es grande",
+      "*Hay una ventana. Ella es grande"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-106"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado: Referencia a los participantes del discurso",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-107"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado: Referencia a los participantes del discurso: Noción de persona de los pronombres y",
+    "examples": [
+      "yo",
+      "tú"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-108"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado: Referencia a los participantes del discurso: inclusivo (incluye al oyente): + (+ eventualmente terceras personas)",
+    "examples": [
+      "Nosotros",
+      "yo",
+      "tú"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-109"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado: Referencia a los participantes del discurso: no inclusivo (excluye al oyente): +",
+    "examples": [
+      "Nosotros",
+      "yo",
+      "él / ella / ellos / ellas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-110"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado: Referencia a los participantes del discurso: : un solo oyente ( + + eventualmente terceras personas), varios oyentes ( + )",
+    "examples": [
+      "Vosotros",
+      "tú",
+      "tú",
+      "tú",
+      "él / ella / ellos / ellas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-111"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-112"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia: Ausencia con .",
+    "examples": [
+      "hay",
+      "¿Hay parques en tu barrio?",
+      "Sí, hay"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-113"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia: Ausencia en respuestas a preguntas cuando el antecedente es un sustantivo sin determinante ni cuantificador (interpretación inespecífica) .",
+    "examples": [
+      "¿Tienes coche?",
+      "No, no tengo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-114"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-115"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Forma: 1.ª persona de singular .",
+    "examples": [
+      "Me gusta el cine"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-116"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Valores /significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-117"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Valores /significado: Significado de experimentante semántico, pero no sujeto gramatical, con .",
+    "examples": [
+      "gustar",
+      "Me gustan los coches"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-118"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-119"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Forma: Pronombre personal: forma única para el singular y el plural",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-120"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-121"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Pronombre reflexivo , Tendencia a usar formas reflexivas",
+    "examples": [
+      "Levantarse",
+      "peinarse",
+      "desayunarse",
+      "tardarse",
+      "amanecerse",
+      "robarse"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-122"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "",
+    "examples": [
+      "Que"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-123"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "En relativas especificativas con antecedente expreso .",
+    "examples": [
+      "El libro que lee es muy interesante"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-124"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Invariable, carente de flexión. Átono, proclítico /",
+    "examples": [
+      "la profesora que tengo",
+      "las casas que veo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-125"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Naturaleza del antecedente: sustantivo [+ /  humano]",
+    "examples": [
+      "El libro que lee",
+      "La profesora que tengo"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-126"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Función de sujeto y de OD, con antecedente obligatorio . .",
+    "examples": [
+      "La profesora que tengo me gusta mucho",
+      "Vivo en una casa que tiene tres habitaciones"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-127"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "",
+    "examples": [
+      "Qué"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-128"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Tónico con acento gráfico. Posición inicial de su oración. Invariable",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-129"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Aislado, seguido de verbo; seguido de SN",
+    "examples": [
+      "¿Qué estudias?",
+      "¿Qué libro lees?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-130"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Pregunta por objetos o acciones ( humano) ,",
+    "examples": [
+      "¿Qué es eso?",
+      "¿Qué haces?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-131"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "/",
+    "examples": [
+      "Quién",
+      "quiénes"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-132"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "/: Forma singular. Tónico con acento gráfico. Posición inicial",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-133"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "/: Aislado, seguido de verbo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-134"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Pregunta por personas (+ humano) / / /",
+    "examples": [
+      "¿Quién es esa chica?",
+      "Cuánto",
+      "cuánta",
+      "cuántos",
+      "cuántas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-135"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Tónico con acento gráfico. Variable en género y número en concordancia con el sustantivo / tienes?",
+    "examples": [
+      "¿Cuántos años tienes?",
+      "¿Cuántas hermanas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-136"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Adverbios interrogativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-137"
+  },
+  {
+    "level": "A1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Locuciones",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-138"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-139"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De lugar",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-140"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De lugar: Pronominales demostrativos: deícticos, Preferencia por las formas y",
+    "examples": [
+      "aquí",
+      "ahí",
+      "allí",
+      "acá",
+      "allá"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-141"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De lugar: Intensificación de y",
+    "examples": [
+      "lejos",
+      "cerca",
+      "muy lejos",
+      "muy cerca"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-142"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De tiempo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-143"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De tiempo: Pronominales demostrativos deícticos, Uso de adverbios con significados propios [= + ] ahora por hoy",
+    "examples": [
+      "ahora",
+      "hoy",
+      "mañana",
+      "ahoy",
+      "ahora",
+      "hoy"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-144"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De cantidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-145"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De cantidad: . Posición postverbal . .",
+    "examples": [
+      "Poco",
+      "mucho",
+      "bastante",
+      "Duermo poco",
+      "Estudio mucho"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-146"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De cantidad: Oposición / . / . Uso de por",
+    "examples": [
+      "mucho",
+      "muy",
+      "Es muy bonito",
+      "*Es mucho bonito",
+      "demasiado",
+      "mucho",
+      "muy"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-147"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De cantidad: Resultativos. Posición postverbal obligatoria , .",
+    "examples": [
+      "bien",
+      "mal",
+      "Está bien / mal"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-148"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Otros tipos de adverbios nucleares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-149"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Otros tipos de adverbios nucleares: Identificativos polares, afirmativos y negativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-150"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Otros tipos de adverbios nucleares: Identificativos polares, afirmativos y negativos: [nuclear]. / No, soy alemán [el primer no no es nuclear].",
+    "examples": [
+      "Sí",
+      "no",
+      "No tengo hermanos",
+      "No, no\n                        soy alemán",
+      "no"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-151"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Otros tipos de adverbios nucleares: Identificativos polares, afirmativos y negativos: Uso de por",
+    "examples": [
+      "También",
+      "tampoco",
+      "también no",
+      "tampoco"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-152"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios conjuntivos",
+    "topic": "",
+    "description": ". Restricciones impuestas por el tipo de polaridad /",
+    "examples": [
+      "Entonces",
+      "también",
+      "tampoco",
+      "también  sí",
+      "tampoco  no"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-153"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Interrogativos , Posición inicial, seguido de verbo o aislado. Invariable, para preguntar por lugar y modo",
+    "examples": [
+      "dónde",
+      "cómo",
+      "¿Dónde vives?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-154"
+  },
+  {
+    "level": "A1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Locuciones adverbiales",
+    "topic": "",
+    "description": "En posición inicial. Contraste con",
+    "examples": [
+      "Por qué",
+      "porque"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-155"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-156"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Forma: Paradigma de verbos regulares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-157"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Formas voseantes verbales. Diversidad según dos tipos predominantes:, y,, , , ;,",
+    "examples": [
+      "am-áis",
+      "com-ís",
+      "viv-ís",
+      "am-ás",
+      "com-és",
+      "viv-ís",
+      "Vos am-áis",
+      "com-ís",
+      "viv-ís",
+      "Vos am-ás",
+      "com-és",
+      "viv-ís",
+      "vos am-ás",
+      "com-és",
+      "viv-ís",
+      "Tú am-ás",
+      "com-és",
+      "viv-ís"
+    ],
+    "regional_variants": [
+      "Zonas voseantes de Hispanoamérica",
+      "Sierra de Ecuador, zona meridional de Perú, Chile, noroeste y porción patagónica de Argentina y Bolivia (Oruro y Potosí)",
+      "México (Chiapas, Tabaso, Yucatán y Quintana Roo), Centroamérica (excepto mitad oriental de Panamá), Colombia (costa pacífica y andina), Venezuela (interior), Ecuador (costa), Bolivia (excepto Concepción), Argentina (Misiones, Corrientes, Buenos Aires, Entre Ríos, Santa Fe, La Pampa, Río Negro, Chubut y Tierra del Fuego) y Uruguay (excepto zona ultraserrana)",
+      "Oriente y Sur de Bolivia, Uruguay (Montevideo)"
+    ],
+    "id": "gram-a1-158"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Forma: Irregularidades propias:, , Irregularidades de .",
+    "examples": [
+      "ser",
+      "estar",
+      "haber",
+      "ir",
+      "ser",
+      "Vos sos"
+    ],
+    "regional_variants": [
+      "Zonas voseantes de Hispanoamérica"
+    ],
+    "id": "gram-a1-159"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-160"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de presente",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-161"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de presente: Presente actual Estamos en clase de español.",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-162"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de presente: Tendencia al uso de la perífrasis + infinitivo con valor de presente",
+    "examples": [
+      "voy a"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-163"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de presente: Presente durativo .",
+    "examples": [
+      "Vivo en Madrid"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-164"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-165"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Forma: Infinitivo simple en las tres conjugaciones",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-166"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-167"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-168"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal: Independiente: fragmentario, como respuesta a una pregunta sin preposición",
+    "examples": [
+      "¿Qué haces?",
+      "Estudiar."
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-169"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal: En subordinadas sustantivas, en función de sujeto y de OD . . .",
+    "examples": [
+      "Estudiar español es divertido",
+      "Me gusta estudiar español",
+      "Quiero ir a España"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-170"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-171"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Forma: Participios regulares de las tres conjugaciones. Variación de género y número. Concordancia con el sustantivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-172"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-173"
+  },
+  {
+    "level": "A1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Valores / significado: Valor adjetival .",
+    "examples": [
+      "Estoy cansado"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-174"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos adjuntos o modificadores de carácter restrictivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-175"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos adjuntos o modificadores de carácter restrictivo: Adjetivos no relacionales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-176"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos adjuntos o modificadores de carácter restrictivo: Sintagma preposicional: único y no ambiguo (término: sustantivo, infinitivo, adverbio). Introducido por o por otras preposiciones, la clase de hoy [valor de genitivo (posesivo)] [valor asociativo]",
+    "examples": [
+      "de",
+      "el libro de español",
+      "la hora de comer",
+      "la clase\n                    de hoy",
+      "la página del libro",
+      "la vecina del tercero",
+      "casa con jardín"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-177"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores oracionales Oraciones relativas especificativas en indicativo",
+    "examples": [
+      "la chica que lleva gafas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-178"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma nominal",
+    "subcategory": "Concordancia interna al SN",
+    "topic": "",
+    "description": "Regla general: determinante  núcleo  adjetivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-179"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma nominal",
+    "subcategory": "Concordancia del SN con el verbo",
+    "topic": "",
+    "description": "Regla general",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-180"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma nominal",
+    "subcategory": "El vocativo",
+    "topic": "",
+    "description": "En posición inicial y final",
+    "examples": [
+      "Juan, ¿eres de Madrid?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-181"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores Adverbios de grado:",
+    "examples": [
+      "muy",
+      "poco",
+      "bastante"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-182"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos predicativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-183"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos predicativos: Psicológicos de emoción psíquica:",
+    "examples": [
+      "gustar"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-184"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-185"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo",
+    "examples": [
+      "Ser"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-186"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Identificativo Elena.",
+    "examples": [
+      "Soy"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-187"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Pertenencia a una clase (origen, profesión, ideología, materia...) . .",
+    "examples": [
+      "Soy español",
+      "Soy estudiante"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-188"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Localización temporal",
+    "examples": [
+      "Es lunes"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-189"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Identificación con sustantivos y pronombres .",
+    "examples": [
+      "Es él"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-190"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo",
+    "examples": [
+      "Estar"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-191"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Localización espacial .",
+    "examples": [
+      "Está aquí"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-192"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Criterio distribucional, con adverbios de modo: /",
+    "examples": [
+      "bien",
+      "mal"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-193"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Atributo",
+    "description": "Concordancia atributo-sujeto .",
+    "examples": [
+      "Mis compañeras son alemanas"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-194"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Atributo",
+    "description": "El atributo es un sustantivo .",
+    "examples": [
+      "Mario es cocinero"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-195"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Atributo",
+    "description": "El atributo es un adjetivo .",
+    "examples": [
+      "El hijo de Marta es rubio"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-196"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto directo",
+    "description": "OD de persona sin preposición .",
+    "examples": [
+      "Tengo dos hermanos"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-197"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto directo",
+    "description": "OD de cosa .",
+    "examples": [
+      "No tengo teléfono"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-198"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto directo",
+    "description": "El OD es una proposición subordinada Creo que Barcelona es una ciudad muy bonita.",
+    "examples": [
+      "Creo que Barcelona es una ciudad muy\n                    bonita"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-199"
+  },
+  {
+    "level": "A1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto indirecto",
+    "description": "Pronombre de OI de 1.ª persona de singular con .",
+    "examples": [
+      "gustar",
+      "Me gusta bailar"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-200"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Concordancia",
+    "topic": "",
+    "description": "Entre constituyentes o sintagmas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-201"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Concordancia",
+    "topic": "",
+    "description": "Entre constituyentes o sintagmas: Concordancia sujeto-verbo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-202"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Concordancia",
+    "topic": "",
+    "description": "Entre constituyentes o sintagmas: Concordancia sujeto-atributo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-203"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Constituyentes",
+    "topic": "",
+    "description": "Orden neutro o canónico: SVO Tendencia a la presencia de sujeto explícito pronominal con orden SVO",
+    "examples": [
+      "Yo soy"
+    ],
+    "regional_variants": [
+      "El Caribe"
+    ],
+    "id": "gram-a1-204"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-205"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante: Enunciativas (afirmativas y negativas) . / .",
+    "examples": [
+      "Soy español",
+      "No soy español"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-206"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante: Interrogativas directas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-207"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante: Interrogativas directas: Totales, con sentido literal",
+    "examples": [
+      "¿Te llamas Ana?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-208"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante: Interrogativas directas: Parciales, con sentido literal",
+    "examples": [
+      "¿Cuándo vienes?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-209"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-210"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado: Impersonales con el verbo . Tendencia a personalizar el verbo (se interpreta como sujeto un complemento) . . .",
+    "examples": [
+      "haber",
+      "Hay tres personas",
+      "haber",
+      "Habían cajas por todas partes",
+      "Hubieron muchas gentes",
+      "Habíamos muchos"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-a1-211"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado: Copulativas o atributivas .",
+    "examples": [
+      "Soy de Madrid"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-212"
+  },
+  {
+    "level": "A1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado: Transitivas e intransitivas . / .",
+    "examples": [
+      "Estudio español",
+      "Vivo en Italia"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-213"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Copulativas",
+    "topic": "",
+    "description": "Con la conjunción .",
+    "examples": [
+      "y",
+      "Soy americana y vivo en Los Ángeles"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-214"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Copulativas",
+    "topic": "",
+    "description": "Negativas con la conjunción .",
+    "examples": [
+      "ni",
+      "No me gusta el otoño ni el invierno"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-215"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Disyuntivas",
+    "topic": "",
+    "description": "Cn la conjunción o",
+    "examples": [
+      "o",
+      "¿Eres americano o inglés?"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-216"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Adversativas",
+    "topic": "",
+    "description": "Con la conjunción .",
+    "examples": [
+      "pero",
+      "Soy alemán, pero vivo en Suiza"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-217"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Distributivas",
+    "topic": "",
+    "description": "Con .",
+    "examples": [
+      "uno... otro",
+      "Uno habla alemán, otro habla francés"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-218"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de sujeto",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-219"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de sujeto: Con el verbo .",
+    "examples": [
+      "ser",
+      "Hablar español es útil"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-220"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de sujeto: Con el verbo .",
+    "examples": [
+      "gustar",
+      "Me gusta estudiar español"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-221"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de OD Con verbos de actividad mental transitivos de un solo complemento, del tipo .",
+    "examples": [
+      "querer",
+      "Quiero ir a España"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-222"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de OD",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-223"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de OD: Con el verbo , en forma afirmativa .",
+    "examples": [
+      "creer",
+      "Creo que es muy caro"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-224"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente)",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-225"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente): Especificativas o restrictivas, con antecedente expreso .",
+    "examples": [
+      "La profesora que tengo es muy buena"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-226"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Pronombres relativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-227"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Pronombres relativos: Con antecedente expreso, en función de sujeto y de OD",
+    "examples": [
+      "Que",
+      "la amiga que viene conmigo",
+      "un libro que lees"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-228"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-229"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Modo: Indicativo: presente",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-230"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-231"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Tipos: Del enunciado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-232"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Tipos: Del enunciado: En posición pospuesta Estudio español porque mi novio es de Cáceres.",
+    "examples": [
+      "Estudio español porque mi novio es de\n                            Cáceres"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-233"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Tipos: Del enunciado: Causales de motivación (exigencia de sujeto agentivo) .",
+    "examples": [
+      "Estoy en España porque me gusta"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-234"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-235"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad: En causales del enunciado. Detrás de la principal: relación de motivación .",
+    "examples": [
+      "Porque",
+      "Estoy en España porque me gusta"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-236"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad: Contraste (interrogativo) /",
+    "examples": [
+      "por qué",
+      "porque"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-237"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-238"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Modo: Siempre en indicativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-239"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-240"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Integradas en infinitivo .",
+    "examples": [
+      "Tengo un libro para aprender español"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-241"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-242"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Valores / significado: Objetivo: utilidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-243"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Valores / significado: Objetivo: utilidad: Sujeto agentivo con infinitivo .",
+    "examples": [
+      "Estudio español para trabajar en México"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-244"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Valores / significado: Objetivo: utilidad: Sujeto no agentivo con infinitivo .",
+    "examples": [
+      "El boli es para escribir"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-245"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-a1-246"
+  },
+  {
+    "level": "A1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales: + infinitivo .",
+    "examples": [
+      "Para",
+      "Este libro es para aprender español"
+    ],
+    "regional_variants": [],
+    "id": "gram-a1-247"
+  }
+]

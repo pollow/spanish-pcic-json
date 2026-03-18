@@ -1,0 +1,4817 @@
+[
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Antropónimos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-001"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Antropónimos: Apellidos con artículo para designar familias",
+    "examples": [
+      "los Fernández, los González"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-002"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Topónimos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-003"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Topónimos: Accidentes geográficos con artículo obligatorio",
+    "examples": [
+      "el Ebro, los Pirineos, el Teide"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-004"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Topónimos que pueden llevar artículo la China / China, el Japón / Japón, las Canarias / Canarias",
+    "examples": [
+      "la China / China, el Japón / Japón, las\n        Canarias / Canarias"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-005"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Títulos de obras producidas por el hombre",
+    "examples": [
+      "Don Quijote de la Mancha, Las Meninas"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-006"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres comunes",
+    "description": "Sustantivos acotadores *dos [lonchas] de quesos, dos [latas] cocacolas, dos [botellines] aguas [omisión del sustantivo acotador]",
+    "examples": [
+      "una loncha de queso, una pastilla de jabón",
+      "*dos [lonchas] de quesos, dos [latas] cocacolas, dos [botellines]\n        aguas"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-007"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Términos con género distinto en las variedades del español / / la bolsa, el costumbre /",
+    "examples": [
+      "la bombilla",
+      "el bombillo",
+      "el bolso, la costumbre",
+      "la bolsa,\nel costumbre",
+      "el salón",
+      "la sala"
+    ],
+    "regional_variants": [
+      "España",
+      "México, América Central, Las Antillas, Colombia y Venezuela",
+      "España",
+      "parte de México, Costa Rica y Colombia",
+      "España",
+      "Hispanoamérica"
+    ],
+    "id": "gram-b1-008"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Nombres epicenos",
+    "examples": [
+      "la persona, la víctima, el delfín macho / hembra"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-009"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Cambio de género expresa cambio de significado: el manzano / la manzana, el naranjo / la naranja",
+    "examples": [
+      "árbol / fruto",
+      "el manzano / la manzana, el naranjo / la\nnaranja"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-010"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Sustantivos invariables: el género se sabe por el artículo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-011"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Sustantivos invariables: el género se sabe por el artículo: Casos aislados",
+    "examples": [
+      "el / la guía, el / la colega, el / la testigo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-012"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "",
+    "examples": [
+      "Singularia tantum",
+      "Norte, Sur, Este, Oeste, sed, salud"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-013"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "",
+    "examples": [
+      "Pluralia tantum",
+      "ganas, facciones, ojeras"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-014"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Palabras que terminan en ay, ey, oy, uey. /y/ consonante en plural",
+    "examples": [
+      "rey / reyes, ley / leyes, buey / bueyes"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-015"
+  },
+  {
+    "level": "B1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Apellidos de familias o estirpes actuales: singular",
+    "examples": [
+      "los Machado, los Pérez, los García"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-016"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivos calificativos",
+    "description": "Posibilidad de prefijación en los adjetivos evaluativos o valorativos",
+    "examples": [
+      "agradable / desagradable, útil / inútil"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-017"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "Anteposición",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-018"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "Anteposición: Apócope",
+    "examples": [
+      "buen, mal, gran"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-019"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "Anteposición de",
+    "examples": [
+      "mejor, peor, mayor, menor",
+      "mayor seguridad"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-020"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Comparativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-021"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Comparativo: Expresiones comparativas de igualdad",
+    "examples": [
+      "igual de"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-022"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Superlativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-023"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Superlativo absoluto o elativo regular. Sufijo",
+    "examples": [
+      "ísimo",
+      "guapísimo, buenísimo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-024"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Superlativo relativo",
+    "examples": [
+      "el más / menos... de"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-025"
+  },
+  {
+    "level": "B1",
+    "category": "El adjetivo",
+    "subcategory": "Metábasis del adjetivo",
+    "topic": "",
+    "description": "Sustantivación mediante determinante",
+    "examples": [
+      "el grande, el azul"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-026"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-027"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Uso anafórico",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-028"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Uso anafórico: Asociativo",
+    "examples": [
+      "Cogió un libro y miró el índice."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-029"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Uso anafórico: Segunda mención de carácter discursivo",
+    "examples": [
+      "Viajaremos a Marruecos. El viaje será en barco."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-030"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Usos endofóricos o de primera mención, con modificadores restrictivos",
+    "examples": [
+      "Dibujó una cara. / Dibujó la cara de un niño."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-031"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-032"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas al tipo de sustantivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-033"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas al tipo de sustantivo: Obligatorio con apellidos para designar familias y en accidentes geográficos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-034"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas al tipo de sustantivo: Topónimos que pueden llevar artículo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-035"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la presencia de otros determinantes",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-036"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la presencia de otros determinantes: Coaparición con posesivo postnominal",
+    "examples": [
+      "la amiga mía"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-037"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la presencia de otros determinantes: Compatibildad con otro y demás",
+    "examples": [
+      "los otros compañeros"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-038"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la presencia de determinados modificadores Incompatibilidad con oraciones relativas de infinitivo",
+    "examples": [
+      "*Tengo la cosa que decirte."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-039"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Tendencia a usar el artículo con casa con valor posesivo . / .",
+    "examples": [
+      "Vamos a casa",
+      "Vamos a la casa"
+    ],
+    "regional_variants": [
+      "Hispanoamérica",
+      "España",
+      "Hispanoamérica"
+    ],
+    "id": "gram-b1-040"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-041"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Valores / significado: Significado básico: indefinitud. No valor anafórico (referencia disjunta) [el mismo disco].",
+    "examples": [
+      "Me regaló un disco de ópera sabiendo que no me gusta la ópera y este año me vuelve a regalar un disco de ópera. / Me regaló el disco de ópera sabiendo que no me gusta la ópera y este año me vuelve a regalar el disco de ópera"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-042"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-043"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas al tipo de sustantivo. Incompatibilidad con nombres no contables (recategorización por elisión del nombre) [= una taza de café]",
+    "examples": [
+      "un café"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-044"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas a otros componentes del SN. Incompatibilidad con los cuantificadores universales cada y cualquiera",
+    "examples": [
+      "*cada un amigo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-045"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Combinatoria sintáctica Restricciones: imposibilidad de ser sujeto preverbal",
+    "examples": [
+      "*Niños juegan en el patio. / En el patio juegan niños."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-046"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Imposibilidad de interpretación genérica",
+    "examples": [
+      "*Gatos son inteligentes."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-047"
+  },
+  {
+    "level": "B1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Como complemento de otro sustantivo para formar compuestos sintagmáticos",
+    "examples": [
+      "silla de ruedas, profesor de universidad, lápiz de labios, libro de reclamaciones"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-048"
+  },
+  {
+    "level": "B1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-049"
+  },
+  {
+    "level": "B1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: El referente es una oración o enunciado dicho antes",
+    "examples": [
+      "No pienso eso."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-050"
+  },
+  {
+    "level": "B1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-051"
+  },
+  {
+    "level": "B1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Distribución sintáctica: Posibilidad de combinación con determinantes",
+    "examples": [
+      "estos otros"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-052"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-053"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Forma: Oposición posesivo tónico con artículo / sin artículo",
+    "examples": [
+      "Ese bolso es mío. / Ese bolso es el mío."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-054"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Forma: Oposición posesivo tónico / átono",
+    "examples": [
+      "mi amigo, un amigo mío"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-055"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-056"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Sustitución obligatoria del posesivo por un pronombre (dativo posesivo) con posesión inalienable en general",
+    "examples": [
+      "Le cortaron el pelo al cero. / *Cortaron su pelo al cero."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-057"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Sustitución del posesivo por un pronombre (dativo posesivo)",
+    "examples": [
+      "¿Te hago la cama?",
+      "Me han reparado el coche."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-058"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Con sustantivos que pueden seleccionar argumentos [poseedor: de mi propiedad] [agente: el que yo he pintado] [tema: el que han hecho de mí. Yo soy la figura del cuadro]",
+    "examples": [
+      "mi cuadro",
+      "mi cuadro",
+      "mi cuadro"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-059"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Posesivo diferenciador o contrastivo [no el tuyo].",
+    "examples": [
+      "Este es mi libro"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-060"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-061"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica: Combinación con otros elementos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-062"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica: Combinación con otros elementos: Con adjetivo (posesivo detrás)",
+    "examples": [
+      "un amigo suyo muy simpático / *un amigo simpático suyo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-063"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica: Combinación con otros elementos: Con determinantes delante del sustantivo",
+    "examples": [
+      "tres discos míos, algunos discos míos, esos discos míos"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-064"
+  },
+  {
+    "level": "B1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Distribución sintáctica: Combinación con otros elementos: Compatibilidad con el verbo haber",
+    "examples": [
+      "Hay una carta tuya."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-065"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-066"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales: Ordinales, a partir de 11.º",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-067"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-068"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Cada",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-069"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Cada: Distributivo invariable",
+    "examples": [
+      "cada uno por su camino"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-070"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Cada: Consideración de los elementos de un grupo uno por uno",
+    "examples": [
+      "Reparte una hoja a cada alumno."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-071"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-072"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-073"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos: Varios Variación de género (siempre en plural)",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-074"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos: Algo, alguien, alguno",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-075"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos: Algo, alguien, alguno: Referencia a personas. Invariable alguien; con variación de género en singular:",
+    "examples": [
+      "alguno / alguna",
+      "alguna persona"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-076"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos: Algo, alguien, alguno: Referencia a cosas. Invariable algo; con variación de género en singular:",
+    "examples": [
+      "alguno / alguna",
+      "alguna cosa"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-077"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Afirmativos: Algo, alguien, alguno: Diferencia semántica algo / alguien; alguien / alguno [ humano]. / [+ humano]. [primera mención]. / [segunda mención].",
+    "examples": [
+      "Como algo",
+      "Llama alguien",
+      "Ha venido alguien",
+      "Ha venido alguno"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-078"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Negativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-079"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Negativos: Nada, nadie, ninguno",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-080"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Negativos: Nada, nadie, ninguno: Condiciones de aparición de las palabras negativas",
+    "examples": [
+      "No vino ninguno. / *Vino ninguno."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-081"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Negativos: Nada, nadie, ninguno: Referencia a personas. Invariable nadie; con variación de género en singular:",
+    "examples": [
+      "ninguno / ninguna",
+      "ninguna persona"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-082"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Negativos: Nada, nadie, ninguno: Referencia a cosas. Invariable nada; con variación de género en singular:",
+    "examples": [
+      "ninguno / ninguna",
+      "ninguna cosa"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-083"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Negativos: Nada, nadie, ninguno: Diferencia semántica nada / nadie; nadie / ninguno [ humano]. / [+ humano]. [primera mención]. / [segunda mención].",
+    "examples": [
+      "No tengo nada",
+      "No tengo a nadie",
+      "No me ha llamado nadie",
+      "No me ha llamado ninguno"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-084"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Negativos: Nada, nadie, ninguno en combinación con más Distinta distribución sintáctica:",
+    "examples": [
+      "No ha venido nadie más.",
+      "No quiero nada más.",
+      "más nada, más nadie"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-b1-085"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Gradativos o de grado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-086"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Gradativos o de grado: Comparativos En comparativas cantidad, con términos introducidos por de",
+    "examples": [
+      "de",
+      "Cuesta más / menos de 20 euros.",
+      "No cuesta más de 20 euros."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-087"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Gradativos o de grado: Proporcionales cuantificativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-088"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Gradativos o de grado: Proporcionales cuantificativos: Decrecientes o reductores: [valor negativo]. / [valor positivo]. [= un poco].",
+    "examples": [
+      "un poco, poco, algo",
+      "Lee poco",
+      "Lee un poco",
+      "Lee algo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-089"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores focales o presuposicionales",
+    "topic": "",
+    "description": "Excluyentes",
+    "examples": [
+      "Solo",
+      "Solo voy yo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-090"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Estructuras cuantificadas",
+    "topic": "",
+    "description": "Estructuras partitivas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-091"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Estructuras cuantificadas",
+    "topic": "",
+    "description": "Estructuras partitivas: Con La mayoría de los alumnos prefiere ir a clase por la mañana.",
+    "examples": [
+      "mayoría",
+      "La mayoría de los alumnos prefiere ir a clase\npor la mañana."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-092"
+  },
+  {
+    "level": "B1",
+    "category": "Los cuantificadores",
+    "subcategory": "Estructuras cuantificadas",
+    "topic": "",
+    "description": "Estructuras partitivas: Partitivos no intrínsecos:",
+    "examples": [
+      "grupo, montón",
+      "Acudió un montón de gente."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-093"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-094"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Sujeto de proposiciones con verbo conjugado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-095"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Sujeto de proposiciones con verbo conjugado: Presencia cuando son distintos sujetos",
+    "examples": [
+      "Él quiere que vayas."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-096"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Sujeto de proposiciones con verbo conjugado: Ausencia con referente inespecífico",
+    "examples": [
+      "Llaman a la puerta."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-097"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Sujeto de proposiciones con verbo conjugado: Ausencia en proposiciones de infinitivo cuando el sujeto de infinitivo coincide con algún argumento de la oración superior [coincidencia con el sujeto]. [coincidencia con el OI]. [coincidencia con el OD].",
+    "examples": [
+      "Él quiere ir",
+      "Le prohibieron ir a la fiesta",
+      "La invitaron a ir a la fiesta"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-098"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-099"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia: Presencia en oraciones afirmativas cuando el antecedente está en otra oración y es un sustantivo sin determinante ni cuantificador (interpretación inespecífica)",
+    "examples": [
+      "Tengo coche, pero no lo uso nunca."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-100"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-101"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición: Enclisis y proclisis: alternancia con la mayoría de las perífrasis de infinitivo y de gerundio",
+    "examples": [
+      "Empiezo a entenderlo. / Lo empiezo a entender."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-102"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición: Restricciones: siempre enclíticos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-103"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición: Restricciones: siempre enclíticos: El pronombre OD es complemento solo del infinitivo",
+    "examples": [
+      "Conviene aprenderlo. / *Lo conviene aprender."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-104"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición: Restricciones: siempre enclíticos: Verbos factivos:",
+    "examples": [
+      "lamentar, sentir",
+      "*Te siento molestar."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-105"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición: Restricciones: siempre enclíticos: Impersonales",
+    "examples": [
+      "*Lo parece entender."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-106"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me,\nte, le",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-107"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me,\nte, le",
+    "description": "Valores / significado: Valor anafórico (recurso para la tematización)",
+    "examples": [
+      "A Luis le doy el libro."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-108"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me,\nte, le",
+    "description": "Valores / significado: [México, Centroamérica y Chi] Pronombre le muchas veces enclítico y usado únicamente como enfático",
+    "examples": [
+      "le",
+      "¡Ándale!",
+      "¿Qué le haces?"
+    ],
+    "regional_variants": [
+      "México, Centroamérica y Chile"
+    ],
+    "id": "gram-b1-109"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-110"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Pronombre OI ante otro clítico de 3.ª persona de OD",
+    "examples": [
+      "Se lo doy."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-111"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Pronombre recíproco (admite el incremento el uno al otro)",
+    "examples": [
+      "Se quieren."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-112"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Forma en impersonales y pasivas reflejas",
+    "examples": [
+      "se",
+      "En este restaurante se come muy bien.",
+      "Se venden pisos."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-113"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Combinación de los pronombres átonos",
+    "description": "Jerarquía en la ordenación según la persona gramatical: OI + OD",
+    "examples": [
+      "Te las di.",
+      "Me lo dio."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-114"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Combinación de los pronombres átonos",
+    "description": "Pronominalización obligada del OI con la presencia de un átono clítico de OD",
+    "examples": [
+      "Se lo di a Juan. / *Lo di a Juan."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-115"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Combinación de los pronombres átonos",
+    "description": "Los clíticos de OI y OD deben aparecer juntos si el de OI está seleccionado por un verbo que ha seleccionado otro de OD Voy a decírselo. / Se lo voy a decir. / *Le voy a decirlo. / *Lo voy a decirle.",
+    "examples": [
+      "Voy a decírselo. / Se lo voy a decir. / *Le\n\tvoy a decirlo. / *Lo voy a decirle."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-116"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Combinación de los pronombres átonos",
+    "description": "Restricciones: siempre enclíticos",
+    "examples": [
+      "escríbesela, escribírselo, escribiéndoselo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-117"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-118"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Forma: Excepciones con las preposiciones",
+    "examples": [
+      "entre, hasta, según",
+      "según tú / *según ti"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-119"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Que",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-120"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Que: Restricciones con antecedente expreso en relativas especificativas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-121"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Que: Oposición / (antecedente + humano)",
+    "examples": [
+      "que",
+      "quien",
+      "la profesora que tengo / *la profesora quien tengo",
+      "el chico que saludaste / el chico a quien saludaste"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-122"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Adverbios relativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-123"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Qué",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-124"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Qué: Precedido de preposición",
+    "examples": [
+      "¿Con qué escribes?, ¿A qué juegas?"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-125"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Qué: Oposición",
+    "examples": [
+      "qué / cuál"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-126"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Qué: Pregunta por complementos con preposición",
+    "examples": [
+      "¿Con qué escribes?"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-127"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Quién / quiénes",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-128"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Quién / quiénes: Precedido de preposición",
+    "examples": [
+      "¿Con quién trabajas?"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-129"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Quién / quiénes: Pregunt por el OD / OI, precedido de preposición a",
+    "examples": [
+      "a",
+      "¿A quién ves?, ¿A quién le das el libro?"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-130"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Quién / quiénes: Pregunta por complementos con preposición",
+    "examples": [
+      "¿Con quién trabajas?"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-131"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Cuál / cuáles",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-132"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Cuál / cuáles: Tónico con acento gráfico. Posición inicial. Variación de número. Concordancia con el sustantivo no expreso",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-133"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Cuál / cuáles: Aislado, seguido de verbo. Incapacidad para ir seguido de sustantivo",
+    "examples": [
+      "*¿Cuál libro quieres?"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-134"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Cuál / cuáles: Deixis",
+    "examples": [
+      "ad oculos"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-135"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Adverbios interrogativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-136"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Qué",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-137"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Qué: Con adverbio y verbo predicativo",
+    "examples": [
+      "¡Qué bien habla español!"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-138"
+  },
+  {
+    "level": "B1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Qué: Con sustantivo seguido de adjetivo intensificado",
+    "examples": [
+      "¡Qué amigo más simpático tienes!"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-139"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios en -mente",
+    "topic": "",
+    "description": "Restricciones: adjetivos que no pueden formar adverbios en Relacionales",
+    "examples": [
+      "mente",
+      "*alemanamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-140"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-141"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De tiempo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-142"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De tiempo: Distancia temporal infinida, sin preposición de",
+    "examples": [
+      "de",
+      "anteriormente, últimamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-143"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De tiempo: Complementos temporales orientados deíctica o anafóricamente [deíctico] [anafórico]",
+    "examples": [
+      "dentro de dos días",
+      "la semana anterior, un día antes, dos días después"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-144"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De tiempo: Nunca en combinación con Distinta distribución sintáctica:",
+    "examples": [
+      "más",
+      "Ha sido horrible. Nunca más montaré en globo.",
+      "más nunca"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-b1-145"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De cantidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-146"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De cantidad: Posibilidad de movimiento dentro del SV",
+    "examples": [
+      "Has trabajado mucho hoy. / Has trabajado hoy mucho."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-147"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De cantidad: Poco / un poco",
+    "examples": [
+      "He estudiado poco. / He estudiado un poco."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-148"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-149"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: De acción",
+    "examples": [
+      "fácilmente, difícilmente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-150"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: De acción de apreciación subjetiva. Posición postverbal o final",
+    "examples": [
+      "estupendamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-151"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: Resultativos. Posición postverbal obligatoria",
+    "examples": [
+      "totalmente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-152"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: Agentivos. Posición postverbal o final",
+    "examples": [
+      "atentamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-153"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-154"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad: Indicadores y reforzadores de la modalidad .",
+    "examples": [
+      "Posiblemente lleguemos a tiempo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-155"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad: Indicadores y reforzadores de la actitud",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-156"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad: Indicadores y reforzadores de la actitud: Dubitativos aislados, en respuesta a una pregunta o un enunciado previo",
+    "examples": [
+      "seguramente, probablemente, posiblemente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-157"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad: Indicadores y reforzadores de la actitud: Dubitativos integrados en una oración con indicativo o presente de subjuntivo .",
+    "examples": [
+      "Seguramente no está / esté"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-158"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad: Escala en el grado de duda (). Equivalencia con construcciones impersonales ... [= Es probable que...]",
+    "examples": [
+      "seguramente - difícilmente",
+      "Seguramente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-159"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios conjuntivos",
+    "topic": "",
+    "description": "Reforzadores y matizadores de la coordinación. Movilidad dentro de la coordinada",
+    "examples": [
+      "Era un título corto y además bonito."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-160"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios conjuntivos",
+    "topic": "",
+    "description": "Matiz adversativo: . Equivalencia con excepto. Movilidad en la posición",
+    "examples": [
+      "menos",
+      "Fueron todos menos yo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-161"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Focalizadores",
+    "topic": "",
+    "description": "Particularizadores Posición",
+    "examples": [
+      "sobre todo",
+      "Me gustan todos los barrocos, sobre todo Boccherini."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-162"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Focalizadores",
+    "topic": "",
+    "description": "Excluyentes",
+    "examples": [
+      "solo, solamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-163"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Intensificadores",
+    "topic": "",
+    "description": "",
+    "examples": [
+      "Totalmente, realmente, verdaderamente",
+      "Eso no fue lo que ocurrió realmente. / Me encuentro realmente mal."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-164"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Relativo , con indicativo",
+    "examples": [
+      "como",
+      "Lo he hecho como dijiste."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-165"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Relativo con indicativo y subjuntivo",
+    "examples": [
+      "cuando",
+      "Me fui cuando llegaron.",
+      "Me iré cuando lleguen."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-166"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Relativo con indicativo y antecedente pronominal demostrativo de lugar",
+    "examples": [
+      "donde",
+      "Allí es donde voy."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-167"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Interrogtivo adónde Con verbos que rigen la preposición a",
+    "examples": [
+      "a",
+      "¿Adónde vas? / *¿Adónde bailas?"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-168"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Contraste nexo subordinante / interrogativo o exclamativo",
+    "examples": [
+      "como",
+      "cómo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-169"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Contraste nexo subordinante / interrogativo o exclamativo",
+    "examples": [
+      "donde",
+      "dónde"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-170"
+  },
+  {
+    "level": "B1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Contraste nexo subordinante / interrogativo o exclamativo",
+    "examples": [
+      "cuando",
+      "cuándo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-171"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-172"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Forma: Irregularidades del presente de indicativo. Sistematización",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-173"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-174"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de presente",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-175"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de presente: Presente gnómico, permanente o general",
+    "examples": [
+      "Dos y dos son cuatro."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-176"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de presente: Presente de las condicionales con valor actual [ahora]",
+    "examples": [
+      "Si lloras",
+      "será porque has hecho algo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-177"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de futuro",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-178"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de futuro: Presente de las condicionales con valor de futuro",
+    "examples": [
+      "Si vienes, te digo un secreto."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-179"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-180"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Valor descriptivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-181"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Valor descriptivo: Acción interrumpida o modificada por otro verbo explícito",
+    "examples": [
+      "Iba por la calle y me encontré con él."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-182"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Valor descriptivo: Imperfecto de conato",
+    "examples": [
+      "Iba a salir cuando sonó el teléfono."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-183"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Valor descriptivo: Coincidencia con una acción pasada",
+    "examples": [
+      "Cuando llegué, estaba afeitándose."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-184"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Imperfecto de cortesía",
+    "examples": [
+      "Quería un jersey rojo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-185"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Estilo indirecto con verbos de lengua, habla o comunicación, de percepción física y mental, de pensamiento. Correlación de tiempos y modos",
+    "examples": [
+      "Dijo que tenía sueño.",
+      "Pensé que estabas cansado.",
+      "Vi que te querías ir."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-186"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito indefinido",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-187"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito indefinido",
+    "description": "Forma: Irregularidades vocálicas y consonánticas",
+    "examples": [
+      "vestir, dormir, leer, tocar"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-188"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito indefinido",
+    "description": "Forma: Irregularidades fonéticas y ortográficas",
+    "examples": [
+      "huir, apagar"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-189"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito indefinido",
+    "description": "Forma: Perfectos fuertes con",
+    "examples": [
+      "a, i, u",
+      "traer, decir, poner"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-190"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito indefinido",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-191"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito indefinido",
+    "description": "Valores / significado: Significado básico: acciones pasadas enmarcadas en un momento temporal preciso. Con verbos no perfectivos",
+    "examples": [
+      "Lo supe."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-192"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-193"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Forma: Paradigma de los verbos regulares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-194"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Forma: Irregularidades",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-195"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Forma: Irregularidades: Síncopa de y de en las terminaciones . Interposición de :",
+    "examples": [
+      "e",
+      "i",
+      "er, ir",
+      "d",
+      "tener, poner, salir"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-196"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Forma: Irregularidades: Síncopa de vocal sin interposición de consonante:",
+    "examples": [
+      "saber, querer, poder"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-197"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Forma: Irregularidades: Pérdida de vocal y de consonante final de la raíz:",
+    "examples": [
+      "e, i",
+      "hacer, decir"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-198"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-199"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Valores / significado: Acciones futuras absolutas",
+    "examples": [
+      "Iré mañana."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-200"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Valores / significado: Preferencia de uso de otras estructuras para expresar futuro: perífrasis + infinitivo, presente de indicativo [= diremos] + infinitivo, + infinitivo, + presente [= diremos] [= ¿Tú sabrás llegar?]. [= Se caerá].",
+    "examples": [
+      "ir a",
+      "vamos a decir",
+      "haber de",
+      "querer",
+      "ir y",
+      "vamos a decir",
+      "¿Tú has de saber llegar?",
+      "Va y se cae"
+    ],
+    "regional_variants": [
+      "Hispanoamérica",
+      "América Central y Colombia"
+    ],
+    "id": "gram-b1-201"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Valores / significado: Las formas del futuro en se usan para expresar otros valores: probabilidad, suposición o conjetura, duda, en frases exclamativas",
+    "examples": [
+      "-ré",
+      "¿Estarán vacías estas cajas?",
+      "Será bonita, pero no me gusta.",
+      "No sé quién escribirá mejor.",
+      "¡Ay, cómo serás!"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-b1-202"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Valores / significado: Futuro de probabilidad",
+    "examples": [
+      "Serán las once."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-203"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-204"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Forma: Paradigma de los verbos regulares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-205"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Forma: Irregularidades",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-206"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Forma: Irregularidades: Síncopa de y de en las terminaciones . Interposición de :",
+    "examples": [
+      "e",
+      "i",
+      "er, ir",
+      "d",
+      "tener, poner, salir"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-207"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Forma: Irregularidades: Síncopa de vocal sin interposición de consonante:",
+    "examples": [
+      "saber, querer, poder"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-208"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Forma: Irregularidades: Pérdida de vocal y de consonante final de la raíz:",
+    "examples": [
+      "e, i",
+      "hacer, decir"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-209"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-210"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Valores / significado: Condicional de cortesía",
+    "examples": [
+      "¿Podría hablar contigo?"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-211"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Valores / significado: Condicional de modestia",
+    "examples": [
+      "Yo diría que eso no era así."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-212"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Valores / significado: Valor de sugerencia con verbos modales:",
+    "examples": [
+      "deber, poder",
+      "Deberías acostarte."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-213"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito perfecto",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-214"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito perfecto",
+    "description": "Forma: Participios irregulares fuertes compuestos",
+    "examples": [
+      "reabierto, descrito, devuelto"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-215"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito perfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-216"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito perfecto",
+    "description": "Valores / significado: Presencia de dos marcadores: explícito existencial e implícito [en mi vida]. / [en aquella época].",
+    "examples": [
+      "Nunca he estado allí",
+      "Nunca estuve allí"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-217"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito perfecto",
+    "description": "Valores / significado: Noción del presente psicológico o presente ampliado aplicado a marcadores como",
+    "examples": [
+      "hace, hace que",
+      "Hace media hora que se ha ido. / Hace media hora que se fue."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-218"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-219"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Forma: Conjugación del verbo en este tiempo",
+    "examples": [
+      "haber"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-220"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-221"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Valores / significado: Valor general: anterioridad respecto de una acción pasada",
+    "examples": [
+      "Cuando llegamos ya se había ido."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-222"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-223"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Forma: Paradigma de los verbos regulares en las tres conjugaciones",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-224"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Forma: Paradigma de los verbos regulares en las tres conjugaciones: Irregularidades heredadas del presente de indicativo",
+    "examples": [
+      "cierro > cierre / cerremos",
+      "pido > pida / pidamos"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-225"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Forma: Paradigma de los verbos regulares en las tres conjugaciones: Irregularidades en el tema y en la raíz:",
+    "examples": [
+      "estar, ser, dar, ir"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-226"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-227"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-228"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro: Con expresiones desiderativas (o para expresar deseos)",
+    "examples": [
+      "Ojalá que tengas suerte."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-229"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro: Con expresiones de duda",
+    "examples": [
+      "Quizá / tal vez vaya."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-230"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro: En oraciones compuestas por subordinación. Coordenadas de presente y de futuro",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-231"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro: Con verbo principal desiderativo, en subordinadas sustantivas (valor desiderativo)",
+    "examples": [
+      "Quiero que vengas."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-232"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro: Estilo indirecto en presente () [imperativo]. > [presente de subjuntivo].",
+    "examples": [
+      "consecutio temporum",
+      "Siéntate",
+      "Dice que me siente"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-233"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro: Construcciones impersonales que suponen juicio valorativo",
+    "examples": [
+      "Es bueno que estudies."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-234"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro: En subordinadas adverbiales temporales introducidas por (con valor de futuro)",
+    "examples": [
+      "antes de que, después de que, cuando",
+      "Me voy antes de que llueva.",
+      "Llámame después de que hablen con él.",
+      "Cuando llegues / *Cuando llegarás"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-235"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes, orientado al presente o al futuro: En subordinadas adverbiales finales introducidas con",
+    "examples": [
+      "para que",
+      "Te lo doy para que lo uses."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-236"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-237"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Forma: Colocación de los pronombres personales (enclíticos)",
+    "examples": [
+      "díselo, decídselo, dámelas, comprémoselas"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-238"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Forma: Imperativo negativo: coincidencia con el presente de subjuntivo (proclisis de los pronombres)",
+    "examples": [
+      "No te vayas."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-239"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-240"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Valor de ruego o petición",
+    "examples": [
+      "Perdóname, por favor."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-241"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Valor de sugerencia o consejo",
+    "examples": [
+      "Acuéstate pronto."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-242"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Valor de aceptación, invitación o concesión. Duplicación del imperativo y otros recursos de carácter repetitivo o enfático",
+    "examples": [
+      " ¿Se puede?",
+      "Sí, claro, pasa, pasa.",
+      "Come, come, que está muy rico."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-243"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Valor de orden o mandato - Contextos no estigmatizantes",
+    "examples": [
+      "Sal de aquí.",
+      "Camarero, póngame un cortado."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-244"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-245"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Forma: El sujeto de los infinitivos  Sujeto tácito: control ejercido por el sujeto [yo]",
+    "examples": [
+      "Yo quiero",
+      "ver una película."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-246"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Forma: Colocación de los pronombres personales (enclíticos)",
+    "examples": [
+      "decírselo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-247"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-248"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-249"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal: Independiente: infinitivos imperativos con valor generalizador [en carteles] [en textos con instrucciones]",
+    "examples": [
+      "No fumar",
+      "Introducir 1 euro en la ranura y apretar el botón"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-250"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal: En subordinadas sustantivas, con verbos que seleccionan dos argumentos (le)",
+    "examples": [
+      "Andar",
+      "ayuda a adelgazar."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-251"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal: En subordinadas interrogativas indirectas",
+    "examples": [
+      "No sé si ir.",
+      "No sé qué hacer."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-252"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-253"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Forma: Colocación de los pronombres personales (enclíticos)",
+    "examples": [
+      "Hablé con Laura y estuvo explicándomelo todo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-254"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-255"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor verbal",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-256"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor verbal: Independiente: fragmentario, como respuesta a una pregunta sin preposición",
+    "examples": [
+      "¿Qué haces?",
+      "Estudiando."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-257"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor verbal: Adjuntos internos [de localización].",
+    "examples": [
+      "La cafetería está saliendo a la derecha"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-258"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor adverbial  Pospuesto, con valor modal",
+    "examples": [
+      "Aprende leyendo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-259"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-260"
+  },
+  {
+    "level": "B1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Valores / significado: Complemento predicativo, sin complementos [del sujeto]. [del objeto].",
+    "examples": [
+      "Me miró satisfecho",
+      "Encontré la tienda cerrada"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-261"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma nominal",
+    "subcategory": "El núcleo\n                        [v. Gramática 1.]",
+    "topic": "",
+    "description": "SN con núcleo elíptico Coordinación de sintagmas",
+    "examples": [
+      "Mi libro y el de Juan"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-262"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos adjuntos o modificadores de carácter restrictivo Sintagma preposicional con núcleos que expresan posesión inalienable",
+    "examples": [
+      "la chica de los ojos azules / *la chica de los ojos"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-263"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos argumentales Sintagma preposicional",
+    "examples": [
+      "la construcción del edificio"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-264"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos no argumentales  Aposición explicativa, separada por comas",
+    "examples": [
+      "Juan, mi hermano, es ingeniero."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-265"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma nominal",
+    "subcategory": "Concordancia del SN con el verbo",
+    "topic": "",
+    "description": "Verbo en plural sujeto en singular elidido cuando el sujeto de la acción está unido a otro por la preposición con [= Yo canté con él]. [= Yo fui contigo].",
+    "examples": [
+      "con",
+      "Cantamos con él",
+      "Fuimos con vos"
+    ],
+    "regional_variants": [
+      "América Central, Colombia, Perú, Chile"
+    ],
+    "id": "gram-b1-266"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos adverbiales o locuciones adverbiales",
+    "examples": [
+      "vacío por dentro"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-267"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-268"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores: Multiplicativos:",
+    "examples": [
+      "el doble de"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-269"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores: Incompatibilidad de los adjetivos elativos y los cuantificadores",
+    "examples": [
+      "enorme, gigantesco / *muy enorme, *muy gigantesco"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-270"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores: Adverbios en",
+    "examples": [
+      "mente",
+      "increíblemente bueno"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-271"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores: Expresiones cuantificadoras l tipo + sustantivo + de + sustantivo",
+    "examples": [
+      "un/una",
+      "de",
+      "un montón de, un grupo de"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-272"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-273"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis verbales  Aspectos formales: identificación de las perífrasis verbales (conmutación por otros elementos, transformación en interrogativa, selección de los complementos del verbo no conjugado) Deseo viajar por todo el mundo. ¿Qué deseo? / Lo deseo. Tengo que viajar por todo el mundo. *¿Qué tengo? / *Lo tengo.",
+    "examples": [
+      "Deseo viajar por todo el mundo.\n¿Qué deseo? / Lo deseo.\nTengo que viajar por todo el mundo.\n*¿Qué tengo? / *Lo tengo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-274"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis modales de infinitivo [con verbo modal]",
+    "examples": [
+      "soler"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-275"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis aspectuales de infinitivo [reiterativas] [perfectivas] [ingresivas] [incoativas]",
+    "examples": [
+      "volver a",
+      "dejar de",
+      "ponerse a",
+      "estar a punto de"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-276"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis aspectuales de gerundio",
+    "examples": [
+      "seguir"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-277"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-278"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo",
+    "examples": [
+      "Ser"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-279"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Construcciones impersonales",
+    "examples": [
+      "Es de noche.",
+      "Es tarde."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-280"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Construcciones frecuentes con sujeto oracional",
+    "examples": [
+      "Es una pena que no vengan a la fiesta."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-281"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo",
+    "examples": [
+      "Estar"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-282"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Criterio distribucional, con el pronombre , que representa a un atributo identificable discursivamente",
+    "examples": [
+      "lo",
+      "Lo está."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-283"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Profesión eventual (con la preposición )",
+    "examples": [
+      "de",
+      "Está de telefonista.",
+      "Está de médico en La Paz."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-284"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Cntidades y precios fluctuantes (con preposición a)",
+    "examples": [
+      "a",
+      "El euro está a..."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-285"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: Variantes sintácticas con el verbo",
+    "examples": [
+      "parecer"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-286"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: Variantes sintácticas con el verbo: Atributivas",
+    "examples": [
+      "Los niños parecen cansados."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-287"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: Variantes sintácticas con el verbo: Con oración subordinada (solo en 3.ª persona de singular)",
+    "examples": [
+      "Parece que los niños están cansados."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-288"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Atributo",
+    "description": "Concordancia verbo en singular-atributo plural",
+    "examples": [
+      "Lo que más me gusta son las vacaciones."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-289"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto indirecto",
+    "description": "Reduplicación del OI",
+    "examples": [
+      "Le he regalado un bolso a María."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-290"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complementos circunstanciales",
+    "description": "El complemento circunstancial es una proposición en indicativo o subjuntivo",
+    "examples": [
+      "Viene cuando puede.",
+      "Vendrá cuando pueda."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-291"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complemento preposicional regido",
+    "description": "Con verbos de uso frecuente seguidos de pronombre o de un SN",
+    "examples": [
+      "hablar de él, pensar en problemas"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-292"
+  },
+  {
+    "level": "B1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complemento preposicional regido",
+    "description": "Doble complementación: OD + complemento preposicional",
+    "examples": [
+      "Me invitó a cenar."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-293"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Concordancia",
+    "topic": "",
+    "description": "Concordancia de los colectivos",
+    "examples": [
+      "Ese grupo de alumnos de español es muy bueno."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-294"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Constituyentes",
+    "topic": "",
+    "description": "Posposición del sujeto cuando es información nueva",
+    "examples": [
+      "Esta mañana ha llegado una carta."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-295"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-296"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante: Dubitativas con indicativo",
+    "examples": [
+      "A lo mejor viene."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-297"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-298"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado: Recíprocas",
+    "examples": [
+      "Se quieren mucho."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-299"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado: Impersonales con verbos unipersonales y de fenómenos atmosféricos",
+    "examples": [
+      "Nieva.",
+      "Llueve."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-300"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado: Impersonales y pasivas reflejas",
+    "examples": [
+      "En este restaurante se come muy bien.",
+      "Se vende piso."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-301"
+  },
+  {
+    "level": "B1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la naturaleza del predicado: Desiderativas",
+    "examples": [
+      "¡Ojalá venga!"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-302"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Adversativas",
+    "topic": "",
+    "description": "Con",
+    "examples": [
+      "sin embargo",
+      "Acepté; sin embargo, no estaba seguro."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-303"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Adversativas",
+    "topic": "",
+    "description": "Con [cuando equivale a y no a Entiendo todo, a pesar de que no sé hablar].",
+    "examples": [
+      "aunque",
+      "Entiendo todo aunque no sé hablar",
+      "Entiendo todo, pero no sé hablar",
+      "Entiendo todo, a pesar de\nque no sé hablar"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-304"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de sujeto",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-305"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de sujeto: Con verbos transitivos que seleccionan dos argumentos: [interpretación referencial con especificación del destinatario]. [interpretación genérica sin especificación del destinatario].",
+    "examples": [
+      "animar, ayudar, invitar",
+      "Leer te ayuda a mejorar el vocabulario",
+      "Leer ayuda a mejorar el vocabulario"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-306"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de sujeto: Con locuciones que forman predicados psicológicos con OI",
+    "examples": [
+      "Me da miedo hablar."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-307"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de sujeto: Con atributos que seleccionan una oración de infinitivo",
+    "examples": [
+      "Es malo comer tanto."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-308"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de sujeto: Con verbos transitivos de valor causativo y sujeto preverbal de significado genérico",
+    "examples": [
+      "Leer mejora el vocabulario."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-309"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de OD  Con verbos de influencia transitivos de dos argumentos como complementos, excepto los verbos de ruego y petición [interpretación genérica sin especificación del destinatario]. [interpretación referencial con especificación del destinatario].",
+    "examples": [
+      "aconsejar, permitir, prohibir...",
+      "El profesor aconseja estudiar más",
+      "El profesor le aconseja estudiar más"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-310"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de sujeto",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-311"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de sujeto: Con verbos intransitivos de afección (gustar, encantar, interesar) que seleccionan OI. Selección del modo (subjuntivo). Orden lineal (sujeto postverbal). Equivalencia con subordinadas de infinitivo",
+    "examples": [
+      "Me encanta que me llames.",
+      "Me encanta ir al cine."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-312"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de sujeto: Con verbos atributivos (). La selección del modo depende de valores externos al verbo. Orden lineal (tendencia a la posición postverbal) [valor semántico del atributo]. [presencia de la negación].",
+    "examples": [
+      "ser, estar, parecer",
+      "Es seguro que lo sabe. / Es probable que lo sepa",
+      "Es seguro que vino. / No es seguro que venga"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-313"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de OD",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-314"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de OD: Con verbos de pensamiento () en forma afirmativa y negativa",
+    "examples": [
+      "creer, pensar...",
+      "No creo que tengas razón."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-315"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de OD: Con verbos desiderativos (). Selección del modo (subjuntivo)",
+    "examples": [
+      "querer",
+      "Quiero que vengas."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-316"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de OD: Con verbos de emoción o sentimiento (). Selección del modo (subjuntivo)",
+    "examples": [
+      "sentir..."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-317"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de OD: Pronominalización de la subordinada",
+    "examples": [
+      "Me lo dijo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-318"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente)",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-319"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente): Especificativas o restrictivas, con antecedente expreso. Restricciones",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-320"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente): Especificativas o restrictivas, con antecedente expreso. Restricciones: Incompatibilidad con nombres propios y pronombres tónicos",
+    "examples": [
+      "*Juan que vive aquí, *Yo que vivo aquí."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-321"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente): Especificativas o restrictivas, con antecedente expreso. Restricciones: Incompatibilidad con los posesivos átonos",
+    "examples": [
+      "*su libro que leo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-322"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente): Especificativas o restrictivas, con antecedente expreso. Restricciones: Incompatibilidad con antecedentes oracionales",
+    "examples": [
+      "*El lugar estaba lejos, que era un problema."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-323"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Pronombres relativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-324"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Pronombres relativos: Que Oposición",
+    "examples": [
+      "que / quien"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-325"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Naturaleza del antecedente",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-326"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Naturaleza del antecedente: Antecedente sustantivo",
+    "examples": [
+      "el libro que leo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-327"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-328"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Modo: Indicativo (en todos los tiempos)",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-329"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-330"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad: Introducidas por Con infinitivo. Correferencialidad de los sujetos. Interpretación no factual [yo] , [yo]",
+    "examples": [
+      "antes de",
+      "Antes de",
+      "salir",
+      "te llamo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-331"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad: Introducidas por Con verbo finito en presente de subjuntivo (coordenadas de presente o de futuro). Interpretación no factual",
+    "examples": [
+      "antes (de) que",
+      "Me voy antes de que llueva."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-332"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Posterioridad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-333"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Posterioridad: Introducidas por Con infinitivo. Correferencialidad de los sujetos. Interpretación no factual [yo] [yo]",
+    "examples": [
+      "después de",
+      "Después de",
+      "comer,",
+      "la llamo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-334"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Posterioridad: Introducidas por Con verbo finito en presente de subjuntivo (coordenadas de presente y de futuro)",
+    "examples": [
+      "después (de) que",
+      "Llegaré después de que empecéis."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-335"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-336"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por + infinitivo Neutralización con con verbo finito. Correferencialidad de los sujetos [= Cuando llegué lo vi].",
+    "examples": [
+      "al",
+      "cuando",
+      "Al llegar, lo vi"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-337"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por",
+    "examples": [
+      "cuando"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-338"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por: Con indicativo y presente de subjuntivo (coordenadas de presente, pasado y futuro)",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-339"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por: Interpretación secuencial o de sucesión",
+    "examples": [
+      "Me fui cuando llegó él."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-340"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por: Interpretación de simultaneidad (con tiempos imperfectivos)",
+    "examples": [
+      "Llegó cuando yo dormía."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-341"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por Con indicativo, con predicados que implican duración",
+    "examples": [
+      "mientras"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-342"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Delimitación",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-343"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Delimitación: Introducidas por",
+    "examples": [
+      "hasta que"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-344"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Delimitación: Introducidas por: Con indicativo y presente de subjuntivo (coordenadas de pasado y de futuro)",
+    "examples": [
+      "Estuve en casa hasta que llegó.",
+      "Estaré en casa hasta que llegues."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-345"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Delimitación: Introducidas por: Restricciones temporales y aspectuales: incompatibilidad con predicados principales con interpretación puntual",
+    "examples": [
+      "Estuve en casa hasta que llegaste. / *Me caí hasta que llegaste."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-346"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Cuestiones relacionadas con las temporales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-347"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Cuestiones relacionadas con las temporales: Movilidad de las temporales",
+    "examples": [
+      "Cuando llegó, Juan estaba borracho. / Cuando Juan llegó estaba borracho. / Juan estaba borracho cuando llegó."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-348"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Cuestiones relacionadas con las temporales: Interpretación del sujeto nulo de la subordinada",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-349"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Cuestiones relacionadas con las temporales: Interpretación del sujeto nulo de la subordinada: Con verbo conjugado [yo / él]",
+    "examples": [
+      "Cuando llegue",
+      "llámame."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-350"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Cuestiones relacionadas con las temporales: Interpretación del sujeto nulo de la subordinada: Con verbo en infinitivo [yo / los invitados]",
+    "examples": [
+      "Al llegar",
+      "llámame."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-351"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De lugar",
+    "description": "Destino",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-352"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De lugar",
+    "description": "Destino: Introducidas por , con antecedente adverbio pronominal demostrativo deíctico de lugar. Modo indicativo",
+    "examples": [
+      "donde",
+      "Allí es donde voy."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-353"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De modo",
+    "description": "Introducidas por Valor de conocimiento, en indicativo",
+    "examples": [
+      "como",
+      "Lo he hecho como dijiste."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-354"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-355"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad: En causales del enunciado. Siempre delante de la principal",
+    "examples": [
+      "Como",
+      "Como no venías, empecé a cenar."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-356"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad: (+ infinitivo) En causales del enunciado",
+    "examples": [
+      "Por",
+      "Lo hizo así por no saber otra manera."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-357"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-358"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Modo: Siempre en indicativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-359"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-360"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Integradas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-361"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Integradas: Complementarias de un sustantivo: X sirve para Y",
+    "examples": [
+      "He comprado las pastillas para adelgazar de la farmacia."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-362"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Integradas: Complementarias de un adjetivo",
+    "examples": [
+      "un libro muy útil para estudiar"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-363"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Integradas: Complementarias de un verbo o de todo el SV [con verbos de utilidad o necesidad; subordinada obligatoria]. [subordinada no obligatoria].",
+    "examples": [
+      "Lo uso para fregar los platos",
+      "Me he levantado temprano para terminar el trabajo"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-364"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-365"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Valores / significado: Objetivo: utilidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-366"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Valores / significado: Objetivo: utilidad: Como complemento argumental (con verbos como )",
+    "examples": [
+      "servir, usar...",
+      "*La cuchara sirve. / La cuchara sirve para comer."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-367"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Valores / significado: Objetivo: utilidad: Como modificador de un SN",
+    "examples": [
+      "pastillas para no toser"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-368"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Valores / significado: Objetivo: consecuencia de condiciones de la principal  Con sustantivo abstracto y verbos de posesión [= Tengo ilusión, luego puedo seguir].",
+    "examples": [
+      "Tengo ilusión para seguir"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-369"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Nexos y conectores finales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-370"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Nexos y conectores finales: + infinitivo [él] [yo] [referencia disjunta]. Tendencia a usar el pronombre antepuesto a infinitivos subordinados con con sujetos no coincidentes",
+    "examples": [
+      "Para",
+      "Me ha dado",
+      "esto para revisar",
+      "para",
+      "Ella cuidó al niño para yo ir a la reunión."
+    ],
+    "regional_variants": [
+      "El Caribe"
+    ],
+    "id": "gram-b1-371"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Nexos y conectores finales",
+    "examples": [
+      "Para que"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-372"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Nexos y conectores finales: Con presente de subjuntivo (coordenadas de presente y de futuro), detrás de la principal [ahora / mañana].",
+    "examples": [
+      "Lo he traído para que lo leas"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-373"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Nexos y conectores finales: Contraste de modo en interrogativas y afirmativas",
+    "examples": [
+      "¿Para qué es esto?",
+      "Para que estés mejor."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-374"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Cuestiones relacionadas con las finales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-375"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Cuestiones relacionadas con las finales: Causalidad / finalidad:",
+    "examples": [
+      "por / para",
+      "Llevo gafas para ver mejor. / Llevo gafas por mi miopía."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-376"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Prótasis en indicativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-377"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Prótasis en indicativo: Presente de indicativo. Incompatibilidad con tiempos futuros",
+    "examples": [
+      "Si viene Carlota iremos al cine. / *Si vendrá Carlota"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-378"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Prótasis en indicativo: Apódosis en presente o futuro imperfecto de indicativo",
+    "examples": [
+      "Si tengo tiempo, voy.",
+      "Si tengo tiempo, iré."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-379"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Prótasis en indicativo: Apódosis en imperativo",
+    "examples": [
+      "Si puedes, ayúdame."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-380"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-381"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Tipos: Condicionales reales en presente o futuro",
+    "examples": [
+      "Si tienes tanto dinero, puedes comprarte un coche.",
+      "Si tienes tanto dinero, podrás viajar."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-382"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-383"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Coordinadas Introducidas por",
+    "examples": [
+      "entonces, o sea que, así (es) que",
+      "Tengo mucho trabajo o sea que no podré salir.",
+      "No había entradas, así (es) que no la vimos."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-384"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Nexos y conectores consecutivos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-385"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Nexos y conectores consecutivos",
+    "examples": [
+      "O sea que, así (es) que"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-386"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Nexos y conectores consecutivos: Valor de consecuencia",
+    "examples": [
+      "Mañana es sábado, o sea que / así es que no hay clase."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-387"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Nexos y conectores consecutivos: Valor de deducción",
+    "examples": [
+      "Voy todas las semanas a la discoteca.",
+      "Así que te gusta bailar."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-388"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Nexos y conectores consecutivos: Posibilidad de ser omitidos",
+    "examples": [
+      "Mañana voy al médico, no voy a clase."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-389"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-390"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Modo: Indicativo Imperativo (con coordinadas y yuxtapuestas)",
+    "examples": [
+      "No soy tonto, así que háblame normalmente."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-391"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-392"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia: Introducidas por (invariable). Con adjetivos y adverbios. Término de la comparación: sustantivos con determinante, adverbios, pronombres sujeto, cuantificadores",
+    "examples": [
+      "igual de... que",
+      "igual de alto que la luna, igual de bien que antes",
+      "Es igual de listo que cualquiera."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-393"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-394"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad: Introducidas por (invariable) Comparación entre clases distintas de individuos u objetos. Con sustantivos. Segundo término de la comparación sin determinante ni cuantificador",
+    "examples": [
+      "más que",
+      "He comprado más libros que revistas."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-395"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad: Introducidas por Carácter superlativo. Escala más alta o más baja en la gradación Comparación de cualidades. Con adjetivos y adverbios",
+    "examples": [
+      "el más / menos de.",
+      "el amigo más fiel de todos"
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-396"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De inferioridad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-397"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De inferioridad: Introducidas por (invariable) Comparación entre clases distintas de individuos u objetos. Con sustantivos. Segundo término de la comparación sin determinante ni cuantificador",
+    "examples": [
+      "menos que",
+      "He comprado menos libros que revistas."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-398"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De cantidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-399"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De cantidad: Introducidas por Cantidad límite excluida. Con cantidad expresa",
+    "examples": [
+      "más... de, menos... de",
+      "Cuesta más / menos de 20 euros."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-400"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De cantidad: Introducidas por Cantidad límite incluida. Con cantidad expresa",
+    "examples": [
+      "no más... de, no menos...de",
+      "No cuesta más / menos de 20 euros."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-401"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-402"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Tipos: Propias Factuales",
+    "examples": [
+      "Aunque me encuentro mal, voy al trabajo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-403"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Nexos y conectores concesivos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-404"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Nexos y conectores concesivos: Aunque Factual con indicativo",
+    "examples": [
+      "Aunque me encuentro mal, voy al trabajo."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-405"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-b1-406"
+  },
+  {
+    "level": "B1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Modo: Indicativo: concesivas que aportan información nueva",
+    "examples": [
+      "Aunque está lloviendo pienso ir a correr."
+    ],
+    "regional_variants": [],
+    "id": "gram-b1-407"
+  }
+]

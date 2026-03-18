@@ -1,0 +1,15 @@
+{
+  "name": "spanish-pcic-json",
+  "version": "1.0.0",
+  "description": "Structured JSON data parsed from the [Plan Curricular del Instituto Cervantes (PCIC)](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/), the official curriculum framework for teaching Spanish as a foreign language.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

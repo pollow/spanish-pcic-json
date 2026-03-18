@@ -1,0 +1,6316 @@
+[
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "Clases de sustantivos",
+    "topic": "Nombres propios",
+    "description": "Antropónimos Apellidos de familias, dinastías o estirpes antiguas o históricas: plural",
+    "examples": [
+      "los Escipiones, los Borbones"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-001"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Cambio de género expresa cambio de significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-002"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Cambio de género expresa cambio de significado: Individual / colectivo",
+    "examples": [
+      "el leño / la leña, el fruto / la fruta"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-003"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Cambio de género expresa cambio de significado: Grande / pequeño",
+    "examples": [
+      "el huerto / la huerta, el cuchillo / la cuchilla, el jarro / la jarra"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-004"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Cambio de género expresa cambio de significado: Significado totalmente diferente",
+    "examples": [
+      "el frente / la frente, el orden / la orden, el coma / la coma"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-005"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El género de los sustantivos",
+    "topic": "",
+    "description": "Cambio de género expresa cambio de significado: Sustantivos ambiguos: masculinos y femeninos",
+    "examples": [
+      "el mar / la mar, el color / la color, el azúcar / la azúcar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-006"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Cambio de acentuación: esdrújulos que desplazan el acento a la sílaba siguiente",
+    "examples": [
+      "régimen / regímenes, espécimen / especímenes"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-007"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Plural de los extranjerismos Hispanización",
+    "examples": [
+      "carnet / carné, carnés, meeting / mitin, mítines, club / clubes, standard / estándar, estándares"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-008"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Apellidos de familias, dinastías o estirpes antiguas o históricas: plural",
+    "examples": [
+      "los Escipiones, los Borbones"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-009"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Significado del plural",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-010"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Significado del plural: Duales léxicos",
+    "examples": [
+      "las tenazas, los alicates, los tirantes"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-011"
+  },
+  {
+    "level": "C1",
+    "category": "El sustantivo",
+    "subcategory": "El número de los sustantivos",
+    "topic": "",
+    "description": "Significado del plural: Sustantivos que cambian de significado al cambiar de número",
+    "examples": [
+      "el celo / los celos, el resto / los restos"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-012"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivos calificativos",
+    "description": "De color Compuestos sintagmáticos. Concordancia de número",
+    "examples": [
+      "verde botella, gris perla, azul turquesa",
+      "dos trajes azul marino / *dos trajes azules marinos"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-013"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivos relacionales",
+    "description": "Adjetivos que admiten usos relacionales y calificativos [relacional = de la familia] [calificativo = conocida]",
+    "examples": [
+      "una empresa familiar",
+      "una cara familiar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-014"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivo relativo posesivo cuyo",
+    "description": "Variación de género y número. Concordancia con lo poseído, no con el antecedente",
+    "examples": [
+      "la chica cuyos padres viven al lado nuestro / *la chica cuya vive al lado nuestro"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-015"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivo relativo posesivo cuyo",
+    "description": "En relativas especificativas",
+    "examples": [
+      "la chica cuyos padres viven al lado nuestro"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-016"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Clases de adjetivos",
+    "topic": "Adjetivo relativo posesivo cuyo",
+    "description": "En relativas explicativas",
+    "examples": [
+      "Ese cantante, cuyos discos han sido criticados..."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-017"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "Anteposición",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-018"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "Anteposición: Con valor de cuantificador: [= en pocos casos]",
+    "examples": [
+      "raro, escaso",
+      "en raros casos"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-019"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "Anteposición: En oraciones exclamativas con",
+    "examples": [
+      "qué",
+      "¡Qué bonito paisaje!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-020"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "El adjetivo aislado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-021"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Posición del adjetivo",
+    "topic": "",
+    "description": "El adjetivo aislado: En complementos predicativos",
+    "examples": [
+      "Orgullosa, respondió al interrogatorio. / Respondió orgullosa al interrogatorio."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-022"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Superlativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-023"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Superlativo absoluto o elativo irregular de adjetivos terminados en ble",
+    "examples": [
+      "amabilísimo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-024"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Grados del adjetivo",
+    "topic": "",
+    "description": "Superlativo absoluto o elativo irregular culto",
+    "examples": [
+      "óptimo, pésimo, mínimo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-025"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Metábasis del adjetivo",
+    "topic": "",
+    "description": "Adverbialización",
+    "examples": [
+      "conduce rápido = conduce rápidamente",
+      "habla claro = habla claramente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-026"
+  },
+  {
+    "level": "C1",
+    "category": "El adjetivo",
+    "subcategory": "Metábasis del adjetivo",
+    "topic": "",
+    "description": "Tendencia a la adverbialización de adjetivos . . .",
+    "examples": [
+      "Viste lindo.",
+      "Anda ligero.",
+      "Escribe muy bonito",
+      "Crece fácil",
+      "Sírvete fuerte"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-c1-027"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-028"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Valor enfático",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-029"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Valor enfático: Con proposición relativa",
+    "examples": [
+      "La cara que puso."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-030"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Valor enfático: Con el neutro",
+    "examples": [
+      "lo",
+      "Lo mal que cantó."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-031"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Valor sustantivador",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-032"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Valor sustantivador: El neutro : con adverbios con complementos",
+    "examples": [
+      "lo",
+      "lo antes que puedas"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-033"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Valor sustantivador: Con infinitivo. Opcional cuando se sobrentiende el sustantivo hecho. Presencia obligada ante infinitivos sustantivados",
+    "examples": [
+      "el ser de otro país / ser de otro país",
+      "*florecer de las plantas"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-034"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Valores / significado: Valor sustantivador: Delante de proposición con verbo conjugado. Opcional ante subordinada sustantiva, cuando se sobrentiende el sustantivo hecho. Presencia obligada ante oración de relativo",
+    "examples": [
+      "Me preocupa el que no me lo haya dicho todavía.",
+      "El que sea listo lo conseguirá."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-035"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-036"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la presencia de otros determinantes  Compatibilidad con cuantificadores con un modificador restrictivo",
+    "examples": [
+      "poco, mucho",
+      "*Va con los pocos amigos. / Va con los pocos amigos que tiene."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-037"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo definido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición sintáctica Casos especiales de compatibilidad con , acompañado de modificador restrictivo [datos conocidos].",
+    "examples": [
+      "hay",
+      "En esta clase hay el lío de siempre"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-038"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-039"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Valores / significado: Valor enfático, con significado consecutivo",
+    "examples": [
+      "Tiene una cara que es de impresión."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-040"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-041"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas al tipo de sustantivo Compatibilidad con el nombre propio [valor prototípico o modélico]. [identificación mediante modificador valorativo]. [recategorización a nombre común]. [precedido de tal].",
+    "examples": [
+      "Un Buñuel sólo puede aparecer una vez",
+      "Escuchamos a un Carreras pletórico",
+      "Tiene un Picasso en su casa",
+      "Vino un tal José Durán"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-042"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones debidas a otros componentes del SN Compatibilidad con construcciones un N de SN sin artículo, con valor enfático",
+    "examples": [
+      "un encanto de persona"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-043"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición o la función sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-044"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición o la función sintáctica: Incompatibilidad de sujeto indefinido de interpretación inespecífica con un predicado estativo o de propiedades",
+    "examples": [
+      "*Un gato es cruce de siamés y gato común"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-045"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "El artículo indefinido",
+    "topic": "",
+    "description": "Distribución sintáctica: Restricciones por la posición o la función sintáctica: Dislocación a la izquierda",
+    "examples": [
+      "Una cámara, mejor que sea digital."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-046"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Como complementos predicativos, con verbos como nombrar, declarar",
+    "examples": [
+      "La nombraron embajadora.",
+      "La declararon zona catastrófica."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-047"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Incompatibilidad con predicados que exigen delimitación:",
+    "examples": [
+      "comerse, beberse, adorar, probar",
+      "*Luis se comió bistec. / Luis comió bistec."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-048"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Precedidos de la preposición Para expresar medio o modo [medio] / [localización] [modo] / [localización]",
+    "examples": [
+      "en",
+      "ir en tren",
+      "ir en el tren",
+      "jugar en campo contrario",
+      "jugar en el campo contrario"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-049"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "Precedidos de ls preposiciones y a",
+    "examples": [
+      "con",
+      "a",
+      "cortar el pelo a navaja, escribir a mano, escribir con bolígrafo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-050"
+  },
+  {
+    "level": "C1",
+    "category": "El artículo",
+    "subcategory": "Ausencia de determinación: los nombres escuetos",
+    "topic": "",
+    "description": "En aposiciones adscriptivas [adscriptiva] / [identificativa]",
+    "examples": [
+      "Valencia, tierra de naranjos",
+      "Madrid, la capital de España"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-051"
+  },
+  {
+    "level": "C1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-052"
+  },
+  {
+    "level": "C1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: Anafórico discursivo. Criterio de proximidad",
+    "examples": [
+      "Vi lagos y montañas. Estas eran majestuosas y aquellos apacibles."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-053"
+  },
+  {
+    "level": "C1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: + oración subordinada",
+    "examples": [
+      "Eso",
+      "Eso que dices es una tontería."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-054"
+  },
+  {
+    "level": "C1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: Valor de condescendencia en oraciones suspendidas",
+    "examples": [
+      "este chico..."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-055"
+  },
+  {
+    "level": "C1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Valores / significado: El referente es una persona [valor despectivo].",
+    "examples": [
+      "Esta es una lista"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-056"
+  },
+  {
+    "level": "C1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Distribución sintáctica",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-057"
+  },
+  {
+    "level": "C1",
+    "category": "Los demostrativos",
+    "subcategory": "Los demostrativos",
+    "topic": "",
+    "description": "Distribución sintáctica: Posición postnominal En exclamaciones con + sustantivo",
+    "examples": [
+      "qué",
+      "¡Qué hombre este!",
+      "¡Qué tiempos aquellos!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-058"
+  },
+  {
+    "level": "C1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-059"
+  },
+  {
+    "level": "C1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Valor cuantificacional (equivalente a bastante)",
+    "examples": [
+      "Esto tiene su dificultad."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-060"
+  },
+  {
+    "level": "C1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Precedidos de artícu neutro lo",
+    "examples": [
+      "lo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-061"
+  },
+  {
+    "level": "C1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Precedidos de artícu neutro lo: Referente desconocido, múltiple o que no se quiere nombrar",
+    "examples": [
+      "Esto es lo tuyo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-062"
+  },
+  {
+    "level": "C1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Precedidos de artícu neutro lo: Con significado de esfuerzo o sufrimiento",
+    "examples": [
+      "Pasé lo mío."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-063"
+  },
+  {
+    "level": "C1",
+    "category": "Los posesivos",
+    "subcategory": "Los posesivos",
+    "topic": "",
+    "description": "Valores / significado: Expresiones fijas de contacto con el interlocutor",
+    "examples": [
+      "hija mía, cariño mío"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-064"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-065"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Numerales: Partitivos",
+    "examples": [
+      "la enésima parte, la mitad de la mitad"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-066"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-067"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales",
+    "examples": [
+      "Todo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-068"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Con valor generalizador inespecífico",
+    "examples": [
+      "Todo hombre necesita una mujer."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-069"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Precedido la preposición de, con significado de variedad",
+    "examples": [
+      "de",
+      "Sabe de todo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-070"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Relativo cuantificador",
+    "examples": [
+      "cuanto"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-071"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Relativo cuantificador: Variación de género y número. Concordancia con el antecedente o referente",
+    "examples": [
+      "Di cuantas mentiras quieras."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-072"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Relativo cuantificador: En relativas especificativas",
+    "examples": [
+      "Di cuantas mentiras quieras de mí."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-073"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Relativo cuantificador: Con antecedente expreso, detrás del relativo",
+    "examples": [
+      "Di cuantas mentiras quieras. / *Di mentiras cuantas quieras."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-074"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Relativo cuantificador: Sin antecedente expreso con invariable",
+    "examples": [
+      "cuanto",
+      "Come cuanto quieras."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-075"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Relativo cuantificador: Precedido de . Restricciones",
+    "examples": [
+      "todo",
+      "todo cuanto diga / *todo cuanto me habrá gustado"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-076"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales",
+    "examples": [
+      "Cada uno"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-077"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Antecedente SN: concordancia en género, no en número",
+    "examples": [
+      "Cada una nos fuimos por nuestro lado."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-078"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Valor impersonal",
+    "examples": [
+      "Cada uno tiene su criterio."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-079"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales",
+    "examples": [
+      "Cualquiera"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-080"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Invariable. Nunca delante de sustantivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-081"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Con sustantivo",
+    "examples": [
+      "un libro cualquiera / *el libro cualquiera"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-082"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Universales: Sin sustantivo con indefinido",
+    "examples": [
+      "uno/a",
+      "uno cualquiera de esos"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-083"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-084"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "No universales: Elementos con valor negativo",
+    "examples": [
+      "jamás, en mi vida, en la vida"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-085"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Gradativos o de grado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-086"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Gradativos o de grado: Comparativos En comparativas de cantidad con término proposición de relativo introducido por",
+    "examples": [
+      "de lo que / que lo que",
+      "Sabe más de lo que esperaba."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-087"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores propios",
+    "topic": "",
+    "description": "Gradativos o de grado: Proporcionales cuantificativos:",
+    "examples": [
+      "bien",
+      "un té bien caliente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-088"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores focales o presuposicionales",
+    "topic": "",
+    "description": "Incluyentes",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-089"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores focales o presuposicionales",
+    "topic": "",
+    "description": "Incluyentes",
+    "examples": [
+      "Ni siquiera",
+      "No vino ni siquiera él. / Ni siquiera él vino."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-090"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores focales o presuposicionales",
+    "topic": "",
+    "description": "Excluyentes",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-091"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Cuantificadores focales o presuposicionales",
+    "topic": "",
+    "description": "Excluyentes",
+    "examples": [
+      "Al menos",
+      "Al menos tú me apoyaste."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-092"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Estructuras cuantificadas",
+    "topic": "",
+    "description": "Estructuras partitivas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-093"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Estructuras cuantificadas",
+    "topic": "",
+    "description": "Estructuras partitivas: Con",
+    "examples": [
+      "totalidad, resto",
+      "El resto de los asistentes."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-094"
+  },
+  {
+    "level": "C1",
+    "category": "Los cuantificadores",
+    "subcategory": "Estructuras cuantificadas",
+    "topic": "",
+    "description": "Estructuras partitivas: Concordancia con artículo indeterminado",
+    "examples": [
+      "ad sensum",
+      "Un grupo de políticos votaron a favor. / *El grupo de políticos votaron a favor."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-095"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-096"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Forma: Pronombre neutro de 3.ª persona",
+    "examples": [
+      "ello"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-097"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-098"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Presencia para resolver una ambigüedad debida a la flexión verbal, con tiempos del subjuntivo y del condicional",
+    "examples": [
+      "¡Más quisiera (él / yo / Ud.)!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-099"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Presencia en construcciones absolutas de infinitivo y gerundio",
+    "examples": [
+      "Al llegar él, todos se callaron."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-100"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Presencia / ausencia: Presencia en estructuras de reduplicación, con valor enfático. Refuerzo mediante",
+    "examples": [
+      "mismo, solo",
+      "Luis limpia el coche él (mismo / solo)."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-101"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-102"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado: Referente ( humano)",
+    "examples": [
+      "Deja la alarma, se enciende ella sola."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-103"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombre sujeto",
+    "description": "Valores / significado: Personificación",
+    "examples": [
+      "La paz lo es todo. Ella debe dirigir nuestra vida."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-104"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-105"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Forma: Leísmo de cosa",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-106"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-107"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia: Alternancia con cambio de significado (una parte / totalidad)",
+    "examples": [
+      "Si te apetece, coge. / Si te apetece, cógelos."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-108"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia: Alternancia sin cambio de significado en algunas estructuras con dos verbos transitivos",
+    "examples": [
+      "Trae papel si lo tienen. / Trae papel si tienen."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-109"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia: Restricciones en la presencia obligatoria con el OD no pronominalizado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-110"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia: Restricciones en la presencia obligatoria con el OD no pronominalizado: Anticipación rectificadora: foco, dislocación a la izquierda",
+    "examples": [
+      "Este coche he elegido, no aquel."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-111"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Presencia / ausencia: Restricciones en la presencia obligatoria con el OD no pronominalizado: Tópico, tema (cuando es inespecífico, sin determinante ni cuantificador)",
+    "examples": [
+      "Discos tienen a montones."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-112"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-113"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición: Alternancia con en construcciones impersonales con y cláusula de relativo",
+    "examples": [
+      "algunos",
+      "haber",
+      "Los hay que piensan lo contrario. / Hay algunos que piensan lo contrario."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-114"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Posición: Alternancia con verbos de percepción física () si el pronombre es complemento de los dos verbos",
+    "examples": [
+      "ver, oír",
+      "Lo he visto hacer. / He visto hacerlo.",
+      "Lo he visto robar. / *He visto robarlo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-115"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-116"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OD",
+    "description": "Valores / significado: Expresiones fijas con pronombres átonos",
+    "examples": [
+      "arreglárselas, fastidiarla, tomarla con"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-117"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-118"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Forma: En oraciones impersonales con + adjetivo",
+    "examples": [
+      "ser, resultar",
+      "Me fue imposible llamar."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-119"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Forma: Presentación del plural del OI en las series [el libro a ellos]. [la verdad a ellas].",
+    "examples": [
+      "se lo",
+      "Se los di",
+      "Se las dije"
+    ],
+    "regional_variants": [
+      "El Caribe, México, Colombia, Panamá, costa del Perú, Ecuador, Argentina"
+    ],
+    "id": "gram-c1-120"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Forma: Laísmo y loísmo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-121"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Presencia / ausencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-122"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Presencia / ausencia: Ausencia cuando el OI no se puede precisar o especificar",
+    "examples": [
+      "Ese asunto interesa muchísimo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-123"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Presencia / ausencia: Alternancia cuando el OI es muy general (referido a todo el mundo, cualquiera...)",
+    "examples": [
+      "Eso (le) sienta mal a cualquiera."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-124"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-125"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Valores / significado: Valor neutro del pronombre en determinados contextos",
+    "examples": [
+      "le",
+      "No le hagas caso a lo que piensen.",
+      "¡Qué le vamos a hacer!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-126"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres átonos de OI: serie me, te, le",
+    "description": "Valores / significado: Tematizador de complementos locativos [= Se echó encima de él / ella]. [= Va detrás de él / ella desde hace tiempo].",
+    "examples": [
+      "Se le echó encima",
+      "Le va detrás desde hace tiempo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-127"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-128"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Forma en impersonales y pasivas reflejas: restricciones",
+    "examples": [
+      "se"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-129"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Forma en impersonales y pasivas reflejas: restricciones: Construcciones impersonles con pacientes (+ humano) introducidos por a",
+    "examples": [
+      "a",
+      "Se saludó a los conferenciantes."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-130"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Forma en impersonales y pasivas reflejas: restricciones: Tendencia a la refleja concordada",
+    "examples": [
+      "Se venden libros."
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-c1-131"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Forma en impersonales y pasivas reflejas: restricciones: Construcciones medio-impersonales ( + serie ) con verbos psicológicos de influencia y agente implícito (+ humano)",
+    "examples": [
+      "se",
+      "me, te, le",
+      "A los miedosos se les asusta enseguida."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-132"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Construcciones con verbo pronominal, seguidas de sustantivo o de infinitivo",
+    "examples": [
+      "acordarse de algo, alegrarse de ir"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-133"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Dativo de interés",
+    "examples": [
+      "Felipe se comió un pollo él solo. / *Felipe se comió pollo él solo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-134"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Valores de se",
+    "description": "Valores / significado: Voz media + serie : valor medio + posesivo",
+    "examples": [
+      "Se",
+      "me, te, le",
+      "Se me abre la boca."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-135"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-136"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Formas amalgamadas: 3.ª persona singular y plural con la preposición Formas para el voseo (vos):",
+    "examples": [
+      "con consigo",
+      "consigo"
+    ],
+    "regional_variants": [
+      "Zonas voseantes de Hispanoamérica"
+    ],
+    "id": "gram-c1-137"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Forma: El pronombre",
+    "examples": [
+      "sí",
+      "Lo pensó para sí."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-138"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-139"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Valores / significado: Reflexivo. Tendencia a sustituirlo por formas equivalentes de sujeto",
+    "examples": [
+      "Habla para sí. / Habla para él."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-140"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Valores / significado: Refuerzo del pronombre de 3.ª persona mediante",
+    "examples": [
+      "mismo/a/os/as",
+      "Lo pensó para sí misma."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-141"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "El pronombre personal",
+    "topic": "Pronombres tónicos complementos preposicionales",
+    "description": "Valores / significado: Referente no necesariamente humano de la 3.ª persona singular y plural",
+    "examples": [
+      "Me gusta esta película; en ella hay mucha acción."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-142"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Que",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-143"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Que: En relativas especificativas",
+    "examples": [
+      "La frase mía que acabas de copiar."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-144"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Que: Naturaleza del antecedente: pronombres indefinidos y demostrativos",
+    "examples": [
+      "Aquellos que lo deseen pueden abstenerse."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-145"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Que: Función de complemento del sustantivo dentro de un SN",
+    "examples": [
+      "Es una película que me recomendó un amigo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-146"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El que, la que, los que, las que, lo que",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-147"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El que, la que, los que, las que, lo que: invariable, con o sin preposición",
+    "examples": [
+      "Lo que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-148"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El que, la que, los que, las que, lo que: En relativas comparativas como segundo término de la comparación",
+    "examples": [
+      "Es más de lo que esperaba."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-149"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El que, la que, los que, las que, lo que: En especificativas restrictivas sin antecedente expreso con . Var del neutro lo",
+    "examples": [
+      "lo que",
+      "lo",
+      "Lo que dices es una tontería."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-150"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El que, la que, los que, las que, lo que: En predicativas con el verbo",
+    "examples": [
+      "haber",
+      "Hay decisiones con las que no estoy de acuerdo. / *Hay decisiones."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-151"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El que, la que, los que, las que, lo que: Naturaleza del antecedente: pronombres indefinidos y demostrativos",
+    "examples": [
+      "aquellos en los que más confío"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-152"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El que, la que, los que, las que, lo que: Restricciones con antecedente expreso: incompatibilidad con antecedentes oracionales, excepto cuando están reproducidos por",
+    "examples": [
+      "lo que",
+      "*El lugar estaba lejos, el que era un problema. / El lugar estaba lejos, lo que era un problema."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-153"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El que, la que, los que, las que, lo que: Relativa como sujeto encabezada por",
+    "examples": [
+      "lo que",
+      "Lo que te digo es verdad."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-154"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Quien / quienes",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-155"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Quien / quienes: Equivalencia con con referente (+ humano). Registro más culto",
+    "examples": [
+      "el / la / los / las que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-156"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Quien / quienes: En relativas explicativas. Alternancia . Preferencia por",
+    "examples": [
+      "quien / que",
+      "que",
+      "Los estudiantes, quienes / que habían hecho una huelga, no aceptaron."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-157"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "Quien / quienes: En relativas libres",
+    "examples": [
+      "Quien habla así no tiene razón."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-158"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El cual, la cual, los cuales, las cuales, lo cual",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-159"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El cual, la cual, los cuales, las cuales, lo cual: Variación de género y de número. Concordancia en número con el artículo. Concordancia con el antecedente",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-160"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El cual, la cual, los cuales, las cuales, lo cual: Con o sin preposición. Alternancia con . Registro culto",
+    "examples": [
+      "el / la / los / las que",
+      "Nos acompañaba un peregrino, con el que / con el cual hicimos amistad."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-161"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El cual, la cual, los cuales, las cuales, lo cual: Restricciones: en relativas explicativas",
+    "examples": [
+      "*la chica la cual me encontré"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-162"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El cual, la cual, los cuales, las cuales, lo cual: En relativas yuxtapuestas",
+    "examples": [
+      "Me dijo que no, lo cual no me gustó nada."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-163"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El cual, la cual, los cuales, las cuales, lo cual: Naturaleza del antecedente: oracional con",
+    "examples": [
+      "lo cual",
+      "Me gritó delante de todos, lo cual me ofendió."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-164"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El cual, la cual, los cuales, las cuales, lo cual: Antecedente expreso obligatorio",
+    "examples": [
+      "*Los cuales vengan, serán bien recibidos."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-165"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El adjetivo relativo posesivo",
+    "examples": [
+      "cuyo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-166"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los relativos",
+    "topic": "",
+    "description": "El relativo cuantificador",
+    "examples": [
+      "cuanto"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-167"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Locuciones adverbiales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-168"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Orden de los elementos con los interrogativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-169"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Orden de los elementos con los interrogativos: En estructuras partitivas con",
+    "examples": [
+      "quién/es, cuál/es, cuanto/a/os/as"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-170"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Orden de los elementos con los interrogativos: En estructuras partitivas con: Posibilidad de separar interrogativo y estructura partitiva",
+    "examples": [
+      "¿Quién es médico de entre los presentes?",
+      "¿Cuál prefieres de todas estas posibilidades? / *¿Cuál prefieres canciones de Serrat?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-171"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Orden de los elementos con los interrogativos: Interrogativos coordinados. Restricciones",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-172"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Orden de los elementos con los interrogativos: Interrogativos coordinados. Restricciones: Facilidad para la coordinación de los adverbios, dificultad de los sujetos y complementos mixtos",
+    "examples": [
+      "*¿Quién y dónde ha guardado mis fotos?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-173"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los interrogativos",
+    "topic": "",
+    "description": "Orden de los elementos con los interrogativos: Interrogativos coordinados. Restricciones: Interrogativos adverbiales en posición final con pronombre interrogativo inicial",
+    "examples": [
+      "*¿Para qué y quién te ha dado eso? / ¿Quién te ha dado eso y para qué?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-174"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Cuánto / cuánta / cuántos / cuántas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-175"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Cuánto / cuánta / cuántos / cuántas: Con adjetivo valorativo o evaluativo flexionado",
+    "examples": [
+      "¡Cuántos inocentes le habrán creído!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-176"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Dónde",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-177"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Dónde: Con o sin preposición",
+    "examples": [
+      "¡Dónde nos hemos metido!",
+      "¡Por dónde nos llevó!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-178"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Orden de los elementos con los exclamativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-179"
+  },
+  {
+    "level": "C1",
+    "category": "El pronombre",
+    "subcategory": "Los exclamativos",
+    "topic": "",
+    "description": "Orden de los elementos con los exclamativos: Exclamativo seguido de un SV con o sin clíticos",
+    "examples": [
+      "¡Qué golpe le dio en la cara!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-180"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios en -mente",
+    "topic": "",
+    "description": "Restricciones: adjetivos que no pueden formar adverbios en  Duramente aplicable sólo a acciones como cualitativo equivalente a",
+    "examples": [
+      "mente",
+      "con severidad",
+      "*El bambú crece duramente.",
+      "Le habló duramente."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-181"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-182"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De lugar Preferencia por las formas y frente a y",
+    "examples": [
+      "acá, allá",
+      "acá",
+      "allá",
+      "aquí",
+      "allí"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-c1-183"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-184"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: De acción",
+    "examples": [
+      "angustiosamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-185"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: De acción de apreciación subjetiva. Posición postverbal o final",
+    "examples": [
+      "repulsivamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-186"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: Resultativos. Posición inicial: contextos contrastivos (factores fonéticos)",
+    "examples": [
+      "CLARAMENTE le dijo que no, no confusamente."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-187"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: Agentivos. Con verbos de proceso y de estado",
+    "examples": [
+      "Comprendí rápidamente todo. Tenía orgullosamente este trofeo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-188"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: Posición media e inicial en oraciones activas. Foco de la oración en posición final o inicial (factores fonéticos) en interrogativas y alternativas",
+    "examples": [
+      "Él, severamente, le dirigió la mirada. / Severamente, él le dirigió la mirada.",
+      "¿DESPECTIVAMENTE te habló? / ¿Despectivamente o distraídamente te habló?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-189"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: Expresión simultánea de nociones circunstanciales (causa, instrumento, medio). Correspondencia con sintagmas preposicionales",
+    "examples": [
+      "instintivamente / por instinto",
+      "telefónicamente / por teléfono"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-190"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales facultativos: De modo: Expresión simultánea de una idea de comparación",
+    "examples": [
+      "Me saludó militarmente / como un militar."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-191"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales obligatorios",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-192"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Circunstanciales obligatorios: Posición inicial como foco o contrastivo (factores fonéticos)",
+    "examples": [
+      "MAGNÍFICAMENTE se desenvolvió."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-193"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Otros tipos de adverbios nucleares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-194"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios nucleares o de predicado",
+    "topic": "",
+    "description": "Otros tipos de adverbios nucleares: Adverbio de marco Aquí, ¿vas a trabajar? Mañana, ¿nos veremos? Contextos contrastivos. Factores fonéticos",
+    "examples": [
+      "Aquí, ¿vas a trabajar?\n        Mañana, ¿nos veremos?",
+      "Es ALLÍ donde te dije, no en la otra calle."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-195"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios externos al dictum",
+    "topic": "",
+    "description": "Adverbios nocionales o de punto de vista. Posición parentética inicial",
+    "examples": [
+      "técnicamente, geográficamente, políticamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-196"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios externos al dictum",
+    "topic": "",
+    "description": "Adverbios evaluativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-197"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios externos al dictum",
+    "topic": "",
+    "description": "Adverbios evaluativos: De necesidad y obligación. Como reforzador de expresiones de obligación (tener que, haber que, deber). Casos de posibilidad de omisión , locución",
+    "examples": [
+      "irremediablemente",
+      "por fuerza"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-198"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios externos al dictum",
+    "topic": "",
+    "description": "Adverbios evaluativos: De conocimiento y percepción. Casos de posibilidad de omisión",
+    "examples": [
+      "visiblemente, notoriamente, manifiestamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-199"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios externos al dictum",
+    "topic": "",
+    "description": "Adverbios evaluativos: Epistémicos (juicio subjetivo del emisor ante una proposición dada). Casos de posibilidad de omisión",
+    "examples": [
+      "correctamente, erróneamente, exageradamente",
+      "Javier piensa erróneamente que el problema está resuelto."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-200"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-201"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad: Reforzadores del valor de verdad de la aserción. Selección del modo indicativo. Imposibilidad de ser intensificados",
+    "examples": [
+      "*innegablemente tenga razón",
+      "*muy indiscutiblemente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-202"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Relacionados con la modalidad: Restrictivos del valor de verdad de la aserción. Selección del modo indicativo. Imposibilidad de ser intensificados",
+    "examples": [
+      "supuestamente, aparentemente",
+      "*muy supuestamente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-203"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Adverbios de enunciación",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-204"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Adverbios de enunciación: Metalingüísticos: orientados al código  Reformuladores de equivalencia",
+    "examples": [
+      "literalmente, textualmente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-205"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios del modus",
+    "topic": "",
+    "description": "Adverbios de enunciación: Orientados hacia el emisor o el receptor  Orientados hacia el receptor en interrogativas. Movilidad en la posición (no restricciones)",
+    "examples": [
+      "francamente, sinceramente, honestamente",
+      "Francamente, ¿crees que es buena idea?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-206"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios conjuntivos",
+    "topic": "",
+    "description": "Matizadores de la coordinación con sentido consecutivo",
+    "examples": [
+      "consecuentemente, por consiguiente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-207"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios conjuntivos",
+    "topic": "",
+    "description": "Adversativos restrictivos con función coordinante",
+    "examples": [
+      "solo que, únicamente que",
+      "Tenía buena intención, solo que no me expresé bien."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-208"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios conjuntivos",
+    "topic": "",
+    "description": "Matiz concesivo en posición inicial",
+    "examples": [
+      "contrariamente a lo que piensas"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-209"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios conjuntivos",
+    "topic": "",
+    "description": "y en comparaciones de equiparación",
+    "examples": [
+      "También",
+      "tampoco",
+      "Si tú sabes mucho, él tampoco se queda atrás."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-210"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios conjuntivos",
+    "topic": "",
+    "description": "Continuativos transicionales: matizadores de la aseveración e introductores de un tema nuevo",
+    "examples": [
+      "ahora, ahora bien"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-211"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Focalizadores",
+    "topic": "",
+    "description": "Excluyentes",
+    "examples": [
+      "sencillamente, simplemente"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-212"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Adverbios relativos e interrogativos",
+    "topic": "",
+    "description": "Relativo con indicativo y subjuntivo",
+    "examples": [
+      "cuanto",
+      "Di cuanto quieras.",
+      "Come cuanto te apetezca."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-213"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Locuciones adverbiales",
+    "topic": "",
+    "description": "Por qué Doble interpretación",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-214"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Locuciones adverbiales",
+    "topic": "",
+    "description": "Por qué Doble interpretación: simple: sentido unitario (pregunta por la causa)",
+    "examples": [
+      "Por qué",
+      "¿Por qué te pronuncias?",
+      "Porque tengo derecho a dar mi opinión."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-215"
+  },
+  {
+    "level": "C1",
+    "category": "El adverbio y las locuciones adverbiales",
+    "subcategory": "Locuciones adverbiales",
+    "topic": "",
+    "description": "Por qué Doble interpretación: compuesto: sin sentido unitario (sintagma preposicional. No pregunta por la causa)",
+    "examples": [
+      "Por qué",
+      "¿Por qué te pronuncias?",
+      "Por la primera opción expuesta."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-216"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-217"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Presente",
+    "description": "Valores / significado: Valor de presente  Presente histórico",
+    "examples": [
+      "Colón llega a América en 1492."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-218"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-219"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Valor descriptivo Acción interrumpida o modificada implícitamente por el contexto: imperfecto de excusa",
+    "examples": [
+      "¡Y yo qué sabía!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-220"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Valor de sorpresa",
+    "examples": [
+      "Anda, estabas aquí.",
+      "Pero, ¿no estabas en París?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-221"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Valor de censura",
+    "examples": [
+      "¿Tú no tenías que hacer los deberes?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-222"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: Estilo indirecto implícito, con marcador temporal de presente o futuro [imperfecto de distanciamiento].",
+    "examples": [
+      "María se casaba mañana.",
+      "Al parecer hoy la veía el médico"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-223"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-224"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Valores / significado: Valor de objeción o rechazo",
+    "examples": [
+      "Será muy listo pero...",
+      "A ti te dará igual, pero a mí no."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-225"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro imperfecto",
+    "description": "Valores / significado: Futuro de mandato",
+    "examples": [
+      "Harás lo que te diga."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-226"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-227"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional simple",
+    "description": "Valores / significado: Valor de objeción o rechazo en el pasado",
+    "examples": [
+      "Sería muy listo pero...",
+      "A ti te daría igual, pero a mí no."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-228"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito perfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-229"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito perfecto",
+    "description": "Valores / significado: Tendencia al uso del pretérito indefinido en lugar del pretérito perfecto",
+    "examples": [
+      "Hoy llegué tarde.",
+      "Este año no pude ir.",
+      "Te llamaron por teléfono hace diez minutos."
+    ],
+    "regional_variants": [
+      "Hispanoamérica, España: zonas septentrionales y meridionales"
+    ],
+    "id": "gram-c1-230"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-231"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Valores / significado: Valor de conato en el pasado",
+    "examples": [
+      "Había estado a punto de equivocarse otra vez.",
+      "Había pensado abandonar el trabajo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-232"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro perfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-233"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro perfecto",
+    "description": "Valores / significado: Valor de objeción o contraste en el pasado",
+    "examples": [
+      "Habrá estudiado mucho pero....",
+      "A ti te habrá dado igual, pero a mí no."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-234"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Futuro perfecto",
+    "description": "Valores / significado: Sustitutivo de , precedido de en pasado",
+    "examples": [
+      "espero que, no creo que, confío en que",
+      "no",
+      "¿No me habré olvidado de algo / nada?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-235"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional compuesto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-236"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de indicativo",
+    "topic": "Condicional compuesto",
+    "description": "Valores / significado: Valor de objeción o contraste en el pasado con significado de anterioridad",
+    "examples": [
+      "Habría estudiado mucho pero....",
+      "A ti te habría dado igual, pero a mí no."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-237"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-238"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-239"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes: Con expresiones desiderativas y matiz despectivo",
+    "examples": [
+      "Así te lleves un buen susto."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-240"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones independientes: Fórmula + presente de subjuntivo, sin previo uso de un imperativo [en una discusión en la que el hablante ha mantenido silencio]",
+    "examples": [
+      "que",
+      "¡Que te calles de una vez, hombre!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-241"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones compuestas por subordinación. Coordenadas de presente y de futuro",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-242"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones compuestas por subordinación. Coordenadas de presente y de futuro: Doble interpretación de los verbos de percepción negados. Selección del modo [verbos de percepción intelectual o mental como verbos de opinión]. [verbos de percepción como verbos de percepción pura].",
+    "examples": [
+      "No veo que tengas motivos",
+      "No ve que hay / haya un letrero ahí"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-243"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones compuestas por subordinación. Coordenadas de presente y de futuro: Verbos de comunicación, lengua o habla negados. Selección del modo [afirmación de lo dicho]. / [matiz de duda o distanciamiento].",
+    "examples": [
+      "No niega que es él",
+      "No niega que sea él"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-244"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En oraciones compuestas por subordinación. Coordenadas de presente y de futuro: Efectos de la negación en la selección del modo, en subordinadas causales [se niega la principal y no la causa]. / [se niega la causa].",
+    "examples": [
+      "No se marcha porque está cansado",
+      "No se marcha porque esté cansado"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-245"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En subordinadas adverbiales finales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-246"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Presente",
+    "description": "Valores / significado: En subordinadas adverbiales finales: Con (locuciones conjuntivas finales)",
+    "examples": [
+      "a fin de (que), con el fin de (que), con la intención de (que), con la finalidad de"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-247"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-248"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: En oraciones independientes, orientado a todas las coordenadas temporales (presente, pasado, futuro)",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-249"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: En oraciones independientes, orientado a todas las coordenadas temporales (presente, pasado, futuro): Con expresiones desiderativas y matiz despectivo",
+    "examples": [
+      "Así tuviera que volver a hacerlo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-250"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: En oraciones independientes, orientado a todas las coordenadas temporales (presente, pasado, futuro): En oraciones exclamativas con + 3.ª persona de singular con valor de deseo irrealizable o imposible",
+    "examples": [
+      "quién",
+      "Quién tuviera tus años."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-251"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito imperfecto",
+    "description": "Valores / significado: En oraciones compuestas por subordinación. Coordenadas de pasado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-252"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito perfecto",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-253"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito perfecto",
+    "description": "Forma: Participios irregulares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-254"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito perfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-255"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito perfecto",
+    "description": "Valores / significado: Sustituye al futuro perfecto de indicativo con valor de probabilidad en oraciones compuestas introducidas por verbos de creencia negados",
+    "examples": [
+      "Pienso que se habrá quedado dormido. / No pienso que se haya quedado dormido."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-256"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-257"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Forma: Participios irregulares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-258"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-259"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Tiempos verbales de subjuntivo",
+    "topic": "Pretérito pluscuamperfecto",
+    "description": "Valores / significado: Orientado a coordenadas de pasado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-260"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Forma",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-261"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Forma: Recursos de repetición o refuerzo del imperativo",
+    "examples": [
+      "Vete ya, he dicho."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-262"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-263"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Matiz irónico en algunos imperativos lexicalizados",
+    "examples": [
+      "¡Mira qué bien!, ¡Vaya, vaya!, ¡Mira tú!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-264"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Valor condicional",
+    "examples": [
+      "Abre la caja y verás qué sorpresa."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-265"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Imperativos lexicalizados: ponderativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-266"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Imperativos lexicalizados: ponderativos: De la cualidad expresada",
+    "examples": [
+      "Mira que eres egoísta."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-267"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Imperativos lexicalizados: ponderativos: De molestia o irritación ante la insistencia",
+    "examples": [
+      "¡Dale!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-268"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "El imperativo",
+    "topic": "",
+    "description": "Valores / significado: Imperativos lexicalizados: ponderativos: De ruego o petición",
+    "examples": [
+      "Anda... ve tú."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-269"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-270"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-271"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal: Independiente: modalizados [exclamativo] [interrogativo].",
+    "examples": [
+      "¡Descansar / haber descansado tres meses!",
+      "¡Qué suerte!",
+      "¿Decirle yo lo que pienso? Ni loco"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-272"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal: En subordinadas sustantivas, en función de complemento de nombre o de adjetivo",
+    "examples": [
+      "su deseo de marcharse / deseoso de verte"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-273"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor verbal: En subordinadas relativas. Restricciones: antecedente nominal indefinido",
+    "examples": [
+      "Tengo un problema que resolver. / *Tengo el problema que resolver."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-274"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Infinitivo",
+    "description": "Valores / significado: Valor nominal [recategorización plena] [recategorización plena] [sin recategorización plena].",
+    "examples": [
+      "los deberes conyugales",
+      "el cantar de los pájaros",
+      "El cantar bien es una ventaja"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-275"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-276"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor verbal",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-277"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor verbal: Independiente: modalizado [exclamativo] [interrogativo]. [mandato con valor general].",
+    "examples": [
+      "¡Siempre protestando por todo! ¡Qué de gente comprando en las rebajas!",
+      "¿Yo pidiéndole perdón? Ni loco",
+      "¡Andando que es gerundio!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-278"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor verbal: Predicativo: en un SN",
+    "examples": [
+      "Sus ojos mirándome con esa pena me conmovieron."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-279"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor verbal: Adjuntos internos [modal].",
+    "examples": [
+      "Me pidieron perdón cantando"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-280"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Gerundio",
+    "description": "Valores / significado: Valor verbal: Adjuntos externos [temporal]. [condicional].",
+    "examples": [
+      "Llegando yo, apareció él",
+      "Estudiando más lograrás aprobar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-281"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-282"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Valores / significado: En pasivas de resultado",
+    "examples": [
+      "Este pueblo está maldito."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-283"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Valores / significado: Independiente modalizado [exclamativo] [exclamativo].",
+    "examples": [
+      "¡Encerrada en estas cuatro paredes!",
+      "¿Confundido? No, estoy segurísimo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-284"
+  },
+  {
+    "level": "C1",
+    "category": "El verbo",
+    "subcategory": "Formas no personales del verbo",
+    "topic": "Participio",
+    "description": "Valores / significado: Construcciones absolutas sin conectores",
+    "examples": [
+      "Terminada la investigación, se cerró el caso"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-285"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "El núcleo\n                        [v. Gramática 1.]",
+    "topic": "",
+    "description": "SN con núcleo elíptico",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-286"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "El núcleo\n                        [v. Gramática 1.]",
+    "topic": "",
+    "description": "SN con núcleo elíptico: Interpretación catafórica en oraciones atributivas",
+    "examples": [
+      "La de los padres es una gran responsabilidad. / *El de María tiene mucha amistad con el hijo de Luisa."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-287"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "El núcleo\n                        [v. Gramática 1.]",
+    "topic": "",
+    "description": "SN con núcleo elíptico: Dislocación a la izquierda",
+    "examples": [
+      "Ordenador, tengo uno viejo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-288"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "El núcleo\n                        [v. Gramática 1.]",
+    "topic": "",
+    "description": "Nominalizaciones",
+    "examples": [
+      "El cantar de los pájaros alegra el espíritu."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-289"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos adjuntos o modificadores de carácter restrictivo Doble interpretación: complemento objetivo / complemento subjetivo, no restrictivo [complemento objetivo: hay un asesino que mató a Juan]/ [complemento subjetivo, valor atributivo: Juan es un asesino]",
+    "examples": [
+      "el asesino de Juan",
+      "el asesino de Juan"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-290"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores oracionales Completiva / sustantiva introducida por proposición en infinitivo o con verbo conjugado: selección de indicativo o subjuntivo",
+    "examples": [
+      "El temor a perderte. / El temor de que te vayas."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-291"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Combinación de adjetivos relacionales argumentales y no argumentales",
+    "examples": [
+      "producción lanar castellana / *producción castellana lanar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-292"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Ambigüedad entre participios y adjetivos [adjetivo: breve] / [participio: por alguien]",
+    "examples": [
+      "una versión reducida",
+      "una versión reducida"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-293"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "Concordancia interna al SN",
+    "topic": "",
+    "description": "Concordancia de sustantivos coordinados con el adjetivo",
+    "examples": [
+      "actitud y formas inaceptables"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-294"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma nominal",
+    "subcategory": "Concordancia interna al SN",
+    "topic": "",
+    "description": "Pluralidad con sentido unitario: bloques semánticos",
+    "examples": [
+      "lengua y literatura francesa"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-295"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Complementos oracionales introducidos por preposición Interrogativas indirectas",
+    "examples": [
+      "interesado en cómo es tu trabajo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-296"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Construcciones atípicas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-297"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Construcciones atípicas: Concordancia l adjetivo en sintagmas superlativos neutros introducidos por de [concordancia con el artículo] / [concordancia con el sustantivo]",
+    "examples": [
+      "de",
+      "una película de lo más divertido",
+      "una película de lo más divertida"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-298"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Construcciones atípicas: Construcción + adjetivo o adverbio [= muy bien]. [= muy linda]",
+    "examples": [
+      "lo más",
+      "Estoy lo más bien",
+      "una casa lo más linda"
+    ],
+    "regional_variants": [
+      "Hispanoamérica"
+    ],
+    "id": "gram-c1-299"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-300"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma adjetival",
+    "subcategory": "Complementos y modificadores",
+    "topic": "",
+    "description": "Modificadores: Expresiones cuantificadoras del tipo",
+    "examples": [
+      "la mar de, la tira de",
+      "Había la mar de gente en la fiesta de Luis."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-301"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos predicativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-302"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos predicativos: Intransitivos que se comportan como transitivos, con complementos internos o tautológicos",
+    "examples": [
+      "Corrió una maratón."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-303"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-304"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Pasiva de resultado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-305"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Pasiva de resultado: Restricciones en la aparición del complemento agente",
+    "examples": [
+      "*Las puertas estarán abiertas por el portero a las 10."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-306"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Pasiva de resultado: Restricciones en los dos tipos de pasivización",
+    "examples": [
+      "*El libro fue tenido por mí."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-307"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Pasiva de resultado: Restricciones en los participios con forma regular e irregular",
+    "examples": [
+      "Este pueblo está maldito. / Este pueblo ha sido maldecido."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-308"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Pasiva de resultado: Uso del adjetivo por el participio en la pasiva de resultado",
+    "examples": [
+      "Ha sido limpiado. / Está limpio."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-309"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis verbales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-310"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis verbales: Perífrasis aspectuales de infinitivo [perfectivas] [inceptivas]",
+    "examples": [
+      "llegar a, acabar por, no alcanzar a",
+      "echar a, echarse a, romper a"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-311"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis verbales: Perífrasis aspectuales de gerundio + gerundio",
+    "examples": [
+      "ir, venir, andar, terminar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-312"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis verbales: Perífrasis modales de infinitivo [dubitativas aproximativas]",
+    "examples": [
+      "venir a"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-313"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos auxiliares: Perífrasis verbales: Perífrasis aspectuales de participio + participio",
+    "examples": [
+      "tener, llevar, dejar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-314"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-315"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo Criterio distribucional",
+    "examples": [
+      "Ser",
+      "Querer es poder."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-316"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: + adjetivo",
+    "examples": [
+      "Ser"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-317"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: + adjetivo: Con adjetivos valorativos que definen un comportamiento. Uso de estar cuando la cualidad se atribuye como episódica o delimitada",
+    "examples": [
+      "Ha sido muy amable al invitarme. / *Has estado muy amable al invitarme. / Ayer estuviste muy amable."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-318"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo",
+    "examples": [
+      "Estar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-319"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Con [a punto de].",
+    "examples": [
+      "para",
+      "Está para salir"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-320"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Con [acción sin realizar]. [a favor de]. [intención].",
+    "examples": [
+      "por",
+      "Están por salir",
+      "Estoy por tu moción",
+      "Estoy por darte una torta"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-321"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: sin adjetivo: Expresiones equivalentes a un estado con",
+    "examples": [
+      "estar que",
+      "Está que arde."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-322"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos copulativos o atributivos: + adjetivo Usos coloquiales",
+    "examples": [
+      "Estar",
+      "Está interesante."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-323"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "El núcleo",
+    "topic": "",
+    "description": "Verbos seudocopulativos",
+    "examples": [
+      "mantenerse, mostrarse"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-324"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto directo",
+    "description": "OD no expreso: confusión verbo transitivo / verbo intransitivo (uso normativo)",
+    "examples": [
+      "*Su padre la pegó. / Su padre le pegó. / Su padre le pegó una bofetada."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-325"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto directo",
+    "description": "Cláusulas mínimas o reducidas: OD aumentado por un elemento predicativo",
+    "examples": [
+      "Eligieron a Luis presidente. / Considero a Luis poco preparado para ese trabajo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-326"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto directo",
+    "description": "Leísmo de cosa",
+    "examples": [
+      "* El libro que me dejaste le leí en vacaciones."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-327"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto indirecto",
+    "description": "Reduplicación del OI: restricciones",
+    "examples": [
+      "Dieron la niña a una familia catalana."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-328"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto indirecto",
+    "description": "Dativo de interés: la forma pronominal exige un OD delimitado; la no pronominal admite, pero no exige, un OD delimitado",
+    "examples": [
+      "Me comí un pollo. / *Me comí pollo.",
+      "Comí un pollo. / Comí pollo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-329"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto indirecto",
+    "description": "Laísmo extendido",
+    "examples": [
+      "* La dije que viniera."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-330"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Objeto indirecto",
+    "description": "Loísmo",
+    "examples": [
+      "* Lo dije que viniera."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-331"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complemento preposicional regido",
+    "description": "Alternancia libre entre OD y complemento regido con",
+    "examples": [
+      "de",
+      "Cuida a Ana. / Cuida de Ana."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-332"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complemento preposicional regido",
+    "description": "Verbos pronominales que rigen preposición",
+    "examples": [
+      "acordarse de / recordar, atreverse a / osar, burlarse de / burlar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-333"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complemento predicativo",
+    "description": "Oraciones subordinadas que pueden funcionar como complemento predicativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-334"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complemento predicativo",
+    "description": "Oraciones subordinadas que pueden funcionar como complemento predicativo: De infinitivo [predicativa del OD].",
+    "examples": [
+      "La vi bajar del autobús"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-335"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complemento predicativo",
+    "description": "Oraciones subordinadas que pueden funcionar como complemento predicativo: De gerundio [ambigua: predicativa del OD o del sujeto].",
+    "examples": [
+      "La vi bajando del autobús"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-336"
+  },
+  {
+    "level": "C1",
+    "category": "El sintagma verbal",
+    "subcategory": "Complementos",
+    "topic": "Complemento predicativo",
+    "description": "Oraciones subordinadas que pueden funcionar como complemento predicativo: De participio",
+    "examples": [
+      "El corredor llegó a la meta aclamado por el público."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-337"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Concordancia",
+    "topic": "",
+    "description": "Concordancia",
+    "examples": [
+      "ad sensum"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-338"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Concordancia",
+    "topic": "",
+    "description": "Concordancia: En construcciones partitivas, para expresar que la acción se aplica a cada individuo",
+    "examples": [
+      "La mayoría de los españoles creen que la situación ha mejorado.",
+      "La mitad votaron en contra.",
+      "El veinte por ciento se abstuvieron."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-339"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Concordancia",
+    "topic": "",
+    "description": "Concordancia: En sintagmas que contienen cuantificadores en singular que expresan pluralidad, seguidos complementos introducidos por de",
+    "examples": [
+      "de",
+      "Un montón de botellas se rompieron.",
+      "Una docena de personas salieron de la sala."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-340"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Concordancia",
+    "topic": "",
+    "description": "Concordancia: Restricciones: sustantivos colectivos",
+    "examples": [
+      "*La gente piensan que...",
+      "*La familia se compraron una casa."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-341"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Constituyentes",
+    "topic": "",
+    "description": "Variaciones en el orden SVO",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-342"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Constituyentes",
+    "topic": "",
+    "description": "Variaciones en el orden SVO: Cambios en el orden natural de los constituyentes",
+    "examples": [
+      "Llega mañana Pedro."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-343"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Constituyentes",
+    "topic": "",
+    "description": "Variaciones en el orden SVO: Inversión obligatoria del sujeto en los incisos citativos",
+    "examples": [
+      "María, dijo Luis, no sabe nada. / *María, Luis dijo, no sabe nada."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-344"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-345"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante: Estructura interrogativa con sujeto antepuesto, más frecuente con tú",
+    "examples": [
+      "¿Y tú qué dices? / ¿Y qué dices tú?"
+    ],
+    "regional_variants": [
+      "Las Antillas, Panamá, Venezuela"
+    ],
+    "id": "gram-c1-346"
+  },
+  {
+    "level": "C1",
+    "category": "La oración simple",
+    "subcategory": "Tipos de oraciones simples",
+    "topic": "",
+    "description": "Según la actitud del hablante: Interrogativas precedidas de tópico",
+    "examples": [
+      "A María, ¿la has visto últimamente?",
+      "A María, ¿quién le ha dicho eso?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-347"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Copulativas",
+    "topic": "",
+    "description": "Asíndeton y polisíndeton Concordancia",
+    "examples": [
+      "Llamé, insistí, volví a llamar. / Llamé e insistí y volví a llamar.",
+      "Viene / vienen a mi casa Pedro y Ana y Juan."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-348"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por coordinación",
+    "subcategory": "Distributivas",
+    "topic": "",
+    "description": "Con",
+    "examples": [
+      "ahora ahora",
+      "Ahora está triste, ahora está contenta."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-349"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de OD",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-350"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de OD: Con algunos verbos de entendimiento y de lengua: alternancia entre infinitivo y verbo conjugado",
+    "examples": [
+      "Creí morirme. / Creí que me moría.",
+      "Dijo vivir en Zaragoza. / Dijo que vivía en Zaragoza."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-351"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de OD: Con verbos de ruego y petición transitivos, de dos argumentos como complementos, que tienen dos interpretaciones (con verbo flexionado y con verbo no flexionado): Excepciones:",
+    "examples": [
+      "pedir, suplicar...",
+      "Pidió salir. / Pidió que saliera.",
+      "Rogó al público guardar calma. / Rogó al público que guardara calma."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-352"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de complemento del nombre",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-353"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de complemento del nombre: Con nombres verbales seguidos de la preposición de",
+    "examples": [
+      "de",
+      "el deseo de volver"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-354"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de complemento del nombre: Con nombres no verbales seguidos de la preposición de",
+    "examples": [
+      "de",
+      "la idea de habernos reunido"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-355"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "De infinitivo",
+    "description": "En función de complemento de un adjetivo o de un participio con régimen preposicional",
+    "examples": [
+      "difícil de resolver, decidido a contarlo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-356"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de sujeto",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-357"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de sujeto: Con complemento preposicional, con verbos de régimen preposicional (). Equivalencia con subordinadas de infinitivo. Selección del modo (subjuntivo). Orden lineal (sujeto preverbal o final de frase)",
+    "examples": [
+      "acabar con, atentar contra...",
+      "Que dijeras eso acabó con su resistencia.",
+      "Que te desentiendas ahora del asunto atenta contra nuestros intereses."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-358"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de sujeto: Con verbos que tienen un sustantivo incorporado que funciona como OD(). Equivalencia con subordinadas de infinitivo. Selección del modo (subjuntivo). Orden lineal (sujeto preverbal)",
+    "examples": [
+      "dar pena, hacer falta..."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-359"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas sustantivas",
+    "topic": "Flexionadas",
+    "description": "En función de sujeto: Con verbos implicativos y evidenciales () que admiten dos argumentos (sujeto que expresa la causa; OD que expresa la consecuencia). Equivalencia con subordinadas de infinitivo. Selección del modo (indicativo). Orden lineal fijo (sujeto preverbal)",
+    "examples": [
+      "implicar, evidenciar, destacar, probar, reflejar...",
+      "Que no hayas aprobado esa asignatura implica que no podrás pasar de curso."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-360"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente)",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-361"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Tipos (en relación con el antecedente): Especificativas o restrictivas. Restricciones Incompatibilidad con posesivos, excepto tónicos postnominales",
+    "examples": [
+      "La frase mía que acabas de leer. / *Mi frase que acabas de leer."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-362"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Pronombres relativos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-363"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Pronombres relativos: Con antecedente expreso, con o sin preposición",
+    "examples": [
+      "El / la cual, los / las cuales"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-364"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Pronombres relativos: Con antecedente expreso, con o sin preposición",
+    "examples": [
+      "Lo que / lo cual"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-365"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Adjetivo relativo posesivo",
+    "examples": [
+      "cuyo"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-366"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Adjetivo relativo posesivo: Con antecedente expreso",
+    "examples": [
+      "la chica cuyos padres viven al lado nuestro"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-367"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Relativo cuantificador",
+    "examples": [
+      "cuanto",
+      "Di cuanto quieras.",
+      "Come cuanto te apetezca."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-368"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Naturaleza del antecedente",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-369"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Naturaleza del antecedente: Pronombres indefinidos y demostrativos",
+    "examples": [
+      "Aquellos que lo deseen pueden abstenerse."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-370"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Naturaleza del antecedente: Relativas libres con antecedente elíptico, con",
+    "examples": [
+      "quien, donde, como",
+      "Quien habla así no tiene razón."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-371"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Naturaleza del antecedente: Relativas con antecedente oracional Con pronombre o sustantivo que remite anafóricamente al antecedente oracional (algo, cosa, hecho...)",
+    "examples": [
+      "Me gritó, lo cual no me gustó.",
+      "Me preguntó por ti, cosa que no me gustó nada."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-372"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "La concordancia de persona",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-373"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "La concordancia de persona: Alternancia de los pronombres yo, tú con la 3.ª persona",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-374"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "La concordancia de persona: Alternancia de los pronombres yo, tú con la 3.ª persona: Con relativas explicativas introducidas por",
+    "examples": [
+      "el / la que",
+      "Yo, el que te apoyé / te apoyó en todo.",
+      "Vosotros, los que os portasteis tan bien / *Vosotros, los que se portaron tan bien."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-375"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "La concordancia de persona: Alternancia de los pronombres yo, tú con la 3.ª persona: La relativa libre o semilibre es un atributo",
+    "examples": [
+      "Yo soy el que lo mando / manda."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-376"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Otras construcciones relativas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-377"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Otras construcciones relativas: Relativas yuxtapuestas . Restricciones: el antecedente tiene que ser contiguo",
+    "examples": [
+      "Con el / la / lo cual",
+      "Faltó Ana. A la cual, por cierto, la han expedientado por eso.",
+      "*Ana no estuvo en la reunión. A la cual (antecedente: Ana), por cierto, han expedientado por eso."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-378"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Otras construcciones relativas: Relativas superpuestas",
+    "examples": [
+      "la fiesta en la que nos conocimos que organizaron los estudiantes"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-379"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Otras construcciones relativas: Relativas y comparativas Relativas en el segundo término de la comparación",
+    "examples": [
+      "Me he molestado por él más de lo que merecía."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-380"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Otras construcciones relativas: Relativas discontinuas",
+    "examples": [
+      "Este es el informe que creo que nos pidió."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-381"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Coordinación de relativas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-382"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Coordinación de relativas: Omisión del relativo en casos de coincidencia funcional en las coordinadas",
+    "examples": [
+      "Esa es la calle donde estudio yo y vive mi hermana."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-383"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adjetivas o de relativo",
+    "topic": "",
+    "description": "Coordinación de relativas: Repetición del relativo: casos de ambigüedad",
+    "examples": [
+      "El que me llamó y me dijo todo fue Pepe. / El que me llamó y el que me dijo todo no son la misma persona."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-384"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-385"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad: Introducidas por Con infinitivo. Interpretación contrafactual [irrealización total de la acción en infinitivo]. [situación en orden de preferencia de dos hechos interpretados negativamente]. [situación en orden de verosimilitud de hechos interpretados como extraños o lejanos].",
+    "examples": [
+      "antes de",
+      "Se fue antes de gritar a alguien",
+      "Antes de volver con él voy a la Luna",
+      "Antes de sacar el carné de conducir me saldrán canas"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-386"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad: Introducidas por",
+    "examples": [
+      "antes (de) que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-387"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad: Introducidas por: Con verbo en presente de subjuntivo (coordenadas de presente o de futuro). Interpretación no factual y contrafactual [no factual]. [contrafactual].",
+    "examples": [
+      "Antes de que (él) pueda decir nada, (yo) presentaré mi dimisión",
+      "Antes de que me saque el carné de conducir me saldrán canas"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-388"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad: Introducidas por",
+    "examples": [
+      "antes que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-389"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad: Introducidas por: Interpretación contrafactual",
+    "examples": [
+      "Antes que acudir a ti me muero de hambre."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-390"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Anterioridad: Introducidas por: Restricciones en el uso de la negación (imposibilidad con interpretación contrafactual)",
+    "examples": [
+      "Él no se acostó antes de que tú llegaras. / *El no se fue antes de gritar a alguien."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-391"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Posterioridad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-392"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Posterioridad: Introducidas por",
+    "examples": [
+      "después (de) que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-393"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Posterioridad: Introducidas por: Con verbo en presente de subjuntivo (coordenadas de presente y de futuro). Referencia de los sujetos: referencia disjunta. Interpretación no factual",
+    "examples": [
+      "Después de que terminemos este proyecto presentaré mi dimisión."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-394"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Posterioridad: Introducidas por Con infinitivo e infinitivo compuesto. Referencia de los sujetos: correferencia y referencia disjunta",
+    "examples": [
+      "tras"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-395"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-396"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por + infinitivo Restricciones de la interpretación temporal (negación, infinitivo compuesto, verbo poder, cuantificadores)",
+    "examples": [
+      "al",
+      "Al no saber nada, no pudo responder."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-397"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por",
+    "examples": [
+      "cuando"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-398"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por: Con nombre (SN) en lengua hablada (solo con sustantivos que tienen valor eventivo) Restricciones (momento anterior al momento del habla)",
+    "examples": [
+      "cuando la guerra",
+      "*Iré cuando la próxima reunión."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-399"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por: Contraste de con el conector de simultaneidad [inclusión o no del momento de habla con perífrasis estar + gerundio]. [posibilidad o no de ir seguido por un SN].",
+    "examples": [
+      "cuando",
+      "mientras",
+      "Estoy descansando mientras él cocina. / *Estoy descansando cuando él cocina",
+      "Cuando el accidente, no me enteré de nada. / *Mientras el accidente, no me enteré de nada"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-400"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por Ambigüedad temporal / condicional, con subjuntivo",
+    "examples": [
+      "mientras",
+      "Me quedaré, mientras haya dinero suficiente."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-401"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Simultaneidad: Introducidas por En indicativo y en subjuntivo (progresión de acciones implicadas)",
+    "examples": [
+      "a medida que, conforme, según",
+      "A medida que vas / vayas leyendo te vas / irás dando cuenta."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-402"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Delimitación",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-403"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Delimitación: La negación con los conectores de delimitación: . Restricciones",
+    "examples": [
+      "desde que no, hasta que no"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-404"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Cuestiones relacionadas con las temporales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-405"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Cuestiones relacionadas con las temporales: Intensificadores (uso y restricciones)",
+    "examples": [
+      "Avísame sólo cuando te lo diga. / *Estaba durmiendo solo cuando me di cuenta de que no estabas."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-406"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Temporales",
+    "description": "Cuestiones relacionadas con las temporales: Temporales que pueden responder a una pregunta (restricciones)",
+    "examples": [
+      "¿Cuándo supiste que ya no te quería?",
+      "Cuando dejó de hablarme. /",
+      "* ¿Cuándo estabas durmiendo tranquilamente?",
+      "Cuando de pronto sonó una explosión."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-407"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De lugar",
+    "description": "Dirección del movimiento",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-408"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De lugar",
+    "description": "Dirección del movimiento: Introducidas por , con verbos de movimiento. Con la preposición . Sin antecedente expreso",
+    "examples": [
+      "donde",
+      "para",
+      "En el cruce tienes que ir para donde te indique la señal."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-409"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De lugar",
+    "description": "Otros valores",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-410"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De lugar",
+    "description": "Otros valores: Introducidas por , con significado de estancia o permanencia, con verbos que no son de movimiento. Sin antecedente expreso. Alternancia de y",
+    "examples": [
+      "donde",
+      "donde",
+      "en donde",
+      "Mandan donde / en donde pueden."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-411"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De modo",
+    "description": "Introducidas por",
+    "examples": [
+      "como"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-412"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "De modo",
+    "description": "Introducidas por: + subjuntivo. Modo de una acción mediante semejanza con acción hipotética: matiz condicional",
+    "examples": [
+      "Como si",
+      "Hace como si no tuviera idea.",
+      "Parece como si tuviera ganas de jugar."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-413"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-414"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Tipos: Del enunciado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-415"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Tipos: Del enunciado: En posición antepuesta, con cierto matiz enfático",
+    "examples": [
+      "Porque es guapo tiene ese trabajo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-416"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Tipos: Del enunciado: Con palabras con valor enfático:",
+    "examples": [
+      "solo",
+      "Te perdono solo porque eres sincero."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-417"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-418"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad: En causales del enunciado. Posición pospuesta y antepuesta",
+    "examples": [
+      "A causa de que",
+      "A causa de que él se ha negado, tengo que hacerlo yo. / Tengo que hacerlo yo, a causa de que él se ha negado."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-419"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad: En causales del enunciado. Circunstancia positiva. Posición pospuesta y antepuesta",
+    "examples": [
+      "Gracias a que",
+      "Gracias a que conduce muy bien, el coche no volcó. / El coche no volcó gracias a que conduce muy bien."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-420"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Causales",
+    "description": "Nexos y conectores de causalidad: En causales del enunciado. Circunstancia negativa. Posición pospuesta y antepuesta",
+    "examples": [
+      "Por culpa de que",
+      "Por culpa de que no deja el tabaco tose sin parar. / Tose sin parar por culpa de que no deja el tabaco."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-421"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-422"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Integradas Complementarias de un adjetivo, con valor consecutivo con el nexo ()",
+    "examples": [
+      "como",
+      "para",
+      "Es demasiado listo (como) para no darse cuenta."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-423"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Periféricas (modificadores oracionales)",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-424"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Periféricas (modificadores oracionales): Separadas por comas",
+    "examples": [
+      "Para que lo sepas, lo he dicho. / Lo he dicho para que lo sepas."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-425"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Tipos: Periféricas (modificadores oracionales): Cambios entonativos [posición inicial, habitual]. [posición final]. [posición parentética].",
+    "examples": [
+      "Para que te enteres, estoy harta",
+      "Estoy harta, para que te enteres",
+      "El resultado, para ser sinceros, no ha sido bueno"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-426"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Valores / significado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-427"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Valores / significado: Objetivo: contraste con matiz concesivo",
+    "examples": [
+      "No habla mal para llevar aquí un año."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-428"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-429"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales: + infinitivo Casos de posición parentética",
+    "examples": [
+      "Para",
+      "Yo, para no variar, me abstengo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-430"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales",
+    "examples": [
+      "Para que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-431"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales: Posición parentética",
+    "examples": [
+      "Es obligatorio, para que te dejen pasar, llevar DNI."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-432"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales: Separado del verbo subordinado",
+    "examples": [
+      "Díselo, para que, en cuanto lo sepa, informe al jefe."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-433"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales: + SN",
+    "examples": [
+      "Con",
+      "con ánimo de, con miras a"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-434"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales: Locuciones conjuntivas finales:",
+    "examples": [
+      "con el fin de (que), con la finalidad de (que)",
+      "Se lo dije con el fin de que reflexionara."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-435"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Nexos y conectores finales: Expresiones que funcionan como locuciones finales:",
+    "examples": [
+      "con idea de (que), con el propósito de (que)",
+      "Lo hice con idea de que él lo viese."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-436"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Cuestiones relacionadas con las finales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-437"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Cuestiones relacionadas con las finales: Expresiones lexicalizadas",
+    "examples": [
+      "para dar y tomar",
+      "para todos los gustos"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-438"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Cuestiones relacionadas con las finales: Interrogativas retóricas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-439"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Cuestiones relacionadas con las finales: Interrogativas retóricas: Con implicación negativa",
+    "examples": [
+      "¿Para qué me molesto si no me hace caso nunca?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-440"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Cuestiones relacionadas con las finales: Interrogativas retóricas: Dubitativas de exploración",
+    "examples": [
+      "¿Para qué me pides que vaya? ¿Para tenerme allí como un jarrón?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-441"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Finales",
+    "description": "Cuestiones relacionadas con las finales: Interrogativas de reproche u opinión",
+    "examples": [
+      "¿Para qué te arreglas tanto?, digo yo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-442"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Prótasis en indicativo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-443"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Prótasis en indicativo: Presente de indicativo en sustitución del imperfecto y del pluscuamperfecto de subjuntivo",
+    "examples": [
+      "Si por casualidad mañana estuviera / estoy bien, te aviso.",
+      "Si hubieras llegado / llegas un minuto antes, habrías visto toda la escena."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-444"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-445"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Tipos: Condicionales hipotéticas irreales",
+    "examples": [
+      "Si no te hubiera presentado a Celia ahora no estarías casado."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-446"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Tipos: Condicionales suspendidas, con matiz desiderativo",
+    "examples": [
+      "¡Ay, si me llamara...!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-447"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-448"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Nexos de condición negativa o eventualidad condicionante del resultado",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-449"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Nexos de condición negativa o eventualidad condicionante del resultado: Con indicativo:",
+    "examples": [
+      "menos si"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-450"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Nexos de condición negativa o eventualidad condicionante del resultado: Con subjuntivo:",
+    "examples": [
+      "a menos que, excepto que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-451"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Nexos de condición remota",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-452"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Nexos de condición remota: Con infinitivo o sustantivo (formal):",
+    "examples": [
+      "(en) caso de",
+      "en caso de duda, en caso de renunciar"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-453"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Nexos de condición remota: Con subjuntivo:",
+    "examples": [
+      "(en) (el) caso de que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-454"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Gerundio",
+    "examples": [
+      "Comiendo más despacio engordarás menos."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-455"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Imperativo",
+    "examples": [
+      "Abre la caja y verás qué sorpresa."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-456"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales",
+    "examples": [
+      "Como"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-457"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Condición de realización no deseada [matiz de amenaza]. [sin amenaza].",
+    "examples": [
+      "Como me dé plantón, se va a enterar",
+      "Como me echen del trabajo, no sé qué voy a hacer"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-458"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Condicionales",
+    "description": "Nexos y conectores condicionales: Posibilidad de ir en suspensión",
+    "examples": [
+      "Como me dé plantón"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-459"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-460"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Coordinadas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-461"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Coordinadas: Introducidas por",
+    "examples": [
+      "luego",
+      "Pienso, luego existo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-462"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Yuxtapuestas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-463"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Yuxtapuestas: Introducidas por",
+    "examples": [
+      "pues, así pues, de ahí (que)",
+      "Los representantes no se pusieron de acuerdo; así pues, habrá que realizar otra asamblea.",
+      "El culpable no estaba entre nosotros; de ahí que nadie confesara."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-464"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Yuxtapuestas: Introducidas por adverbios:",
+    "examples": [
+      "consecuentemente, consiguientemente",
+      "Todo estaba destruido; consecuentemente, tuvimos que irnos de allí."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-465"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Subordinadas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-466"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Subordinadas: De intensidad",
+    "examples": [
+      "con tal... que, cada... que",
+      "Tiene tal genio que no hay quien le aguante.",
+      "Tiene cada salida que..."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-467"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Subordinadas: De intensidad, introducidas por",
+    "examples": [
+      "de un que, si que",
+      "Es de un patoso...",
+      "Si será egoísta que..."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-468"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Consecutivo-comparativas, introducidas por cuantificador +",
+    "examples": [
+      "como para",
+      "Soy lo bastante listo como para entenderlo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-469"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Consecutivas exclamativas",
+    "examples": [
+      "¡Cómo se pondría que le dio un ataque de nervios!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-470"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Consecutivas suspendidas",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-471"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Consecutivas suspendidas: En enunciativas",
+    "examples": [
+      "No sé si lo hará. Es tan escrupuloso"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-472"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Consecutivas suspendidas: En exclamativas",
+    "examples": [
+      "¡Llovía tanto...!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-473"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-474"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Luego",
+    "examples": [
+      "Estaban las luces encendidas, luego había alguien en casa."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-475"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Sustitución del primer término por artículo indeterminado. Posibilidad de aparecer en suspensión",
+    "examples": [
+      "Tanto/as/os/as... que",
+      "Tiene unos nervios que..."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-476"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Con sustantivo. Registro formal",
+    "examples": [
+      "Tal / tales... que",
+      "Es tal su pena que se niega a comer."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-477"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Posición",
+    "examples": [
+      "Pues, así pues",
+      "Necesito confesarte algo.",
+      "Ven, pues, a verme. / Ven a verme, pues."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-478"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos",
+    "examples": [
+      "De ahí"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-479"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Con sustantivo",
+    "examples": [
+      "De ahí su negación."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-480"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Con verbo resultativo en indicativo",
+    "examples": [
+      "De ahí procede su negación."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-481"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Interposición de otras unidades con carácter explicativo",
+    "examples": [
+      "De ahí, y no por otro motivo, su actitud."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-482"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos",
+    "examples": [
+      "De ahí que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-483"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Con subjuntivo",
+    "examples": [
+      "De ahí que se niegue."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-484"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Interposición de otras unidades con carácter explicativo",
+    "examples": [
+      "De ahí, de su antigua enemistad, que pelearan entonces."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-485"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Con anteposición d artículo el",
+    "examples": [
+      "el",
+      "De ahí el que..."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-486"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Cuantificador + , seguido de infinitivo o subjuntivo [correferencialidad]. [no correferencialidad].",
+    "examples": [
+      "como para",
+      "Sabe tanto como para escribir un libro.",
+      "Sabe tanto como para que sea el elegido",
+      "Sabe tanto como para que el jefe lo elija a él"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-487"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Cuantificador + , seguido de infinitivo o subjuntivo [correferencialidad]. [no correferencialidad].: Con el neutro",
+    "examples": [
+      "lo",
+      "Sabe lo bastante como para..."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-488"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Adverbios conjuntivos en :",
+    "examples": [
+      "mente",
+      "consecuentemente, consiguientemente...",
+      "No encontré nada interesante; consecuentemente, no hice ningún regalo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-489"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Nexos y conectores consecutivos: Adverbios y pronombres exclamativos:",
+    "examples": [
+      "qué, quién, cuál, cómo, dónde, cuánto",
+      "¡Cuánto habrá gastado que ahora está sin blanca!"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-490"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Modo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-491"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Consecutivas",
+    "description": "Tipos: Modo: Subjuntivo Efectos de la negación sobre las intensificativas [causal].",
+    "examples": [
+      "No lo guardes tanto que no lo encuentres luego. / No lo guardes tanto que luego no lo encuentras"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-492"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-493"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia: Introducidas por (invariable).",
+    "examples": [
+      "tan como"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-494"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia: Introducidas por (invariable).: Comparación de diferentes cualidades referidas al mismo sujeto",
+    "examples": [
+      "Es tan guapo como tonto."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-495"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia: Introducidas por (invariable).: Término de la comparación: subordinadas",
+    "examples": [
+      "Es tan alto como el que más."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-496"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia: Introducidas por . Término de la comparación: subordinadas Comparación de cantidad de objetos",
+    "examples": [
+      "tanto/a/os/as... como",
+      "He comprado tantos libros como he podido."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-497"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia: Introducidas por (invariable)",
+    "examples": [
+      "tanto... como"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-498"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia: Introducidas por (invariable): Comparación entre acontecimientos o acciones diferentes realizadas por el mismo sujeto",
+    "examples": [
+      "Come tanto como duerme."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-499"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De igualdad o equivalencia: Introducidas por (invariable): Comparación de frecuencia o de intensidad sobre las acciones. Término de la comparación: subordinadas",
+    "examples": [
+      "Corre tanto como los que hacen maratones."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-500"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-501"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad: Introducidas por (invariable)",
+    "examples": [
+      "más que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-502"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad: Introducidas por (invariable): Término de la comparación: subordinadas",
+    "examples": [
+      "Es más listo que los que vinieron ayer."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-503"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad: Introducidas por (invariable): Comparación de diferentes cualidades referidas al mismo sujeto",
+    "examples": [
+      "Es más astuto que inteligente."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-504"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad: Introducidas por (invariable): Comparación de cantidad de objetos diferentes referidos al mismo sujeto",
+    "examples": [
+      "Tiene más objetos inservibles que objetos de valor."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-505"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De superioridad: Introducidas por (invariable): Comparación entre acontecimientos o acciones diferentes realizadas por el mismo sujeto",
+    "examples": [
+      "Come más que duerme."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-506"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De inferioridad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-507"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De inferioridad: Introducidas por (invariable)",
+    "examples": [
+      "menos... que"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-508"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De inferioridad: Introducidas por (invariable): Término de la comparación: subordinadas",
+    "examples": [
+      "Soy menos egoísta que los que te han dicho eso."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-509"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De inferioridad: Introducidas por (invariable): Comparación de cualidades diferentes referidas al mismo sujeto",
+    "examples": [
+      "Es menos antipático que mala persona."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-510"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De inferioridad: Introducidas por (invariable): Comparación de cantidad de objetos diferentes referidos al mismo sujeto",
+    "examples": [
+      "Tiene menos libros que modelitos de marca."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-511"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De inferioridad: Introducidas por (invariable): Comparación entre acontecimientos o acciones diferentes realizadas por el mismo sujeto",
+    "examples": [
+      "Come menos que duerme."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-512"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De modo o cualidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-513"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De modo o cualidad: Introducidas por",
+    "examples": [
+      "a lo (a la manera de, como)",
+      "Baila a lo Elvis Presley."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-514"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De cantidad",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-515"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De cantidad: Introducidas por Cantidad límite excluida. Con cantidad no expresa. Término: relativa",
+    "examples": [
+      "más... de, menos... de",
+      "Cuesta más / menos de lo que esperaba."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-516"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De cantidad: Introducidas por Cantidad límite incluida. Con cantidad no expresa. Término: relativa",
+    "examples": [
+      "no más... de, no menos... de",
+      "No cuesta más / menos de lo que me esperaba."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-517"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "De cantidad: Introducidas por",
+    "examples": [
+      "como si, igual que si",
+      "Actúa igual que si tuviera tres años."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-518"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "Comparativas con valor consecutivo",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-519"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Comparativas",
+    "description": "Comparativas con valor consecutivo: Introducidas por",
+    "examples": [
+      "como para",
+      "No es tan tonto como para no entenderlo."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-520"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Tipos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-521"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Tipos: Impropias",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-522"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Tipos: Impropias: Estructuras reduplicadas universales, con subjuntivo, del tipo",
+    "examples": [
+      "digan lo que digan",
+      "Digan lo que digan, pienso hacer ese viaje."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-523"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Tipos: Impropias: Ponderativas, introducidas por + indicativo",
+    "examples": [
+      "con lo que",
+      "Con lo que nieva, ¿piensas salir?"
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-524"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Nexos y conectores concesivos",
+    "examples": [],
+    "regional_variants": [],
+    "id": "gram-c1-525"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Nexos y conectores concesivos: Concesivas propias factuales y no factuales. Con indicativo y con subjuntivo",
+    "examples": [
+      "Aun si, aun cuando, incluso cuando",
+      "Me rechazaron aun cuando tenía el mejor expediente."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-526"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Nexos y conectores concesivos: Intensivos Con indicativo",
+    "examples": [
+      "(con) el / la, la de",
+      "Con el frío que hace y vas en tirantes.",
+      "Con la de camisas que tienes y te pones una sucia."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-527"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Nexos y conectores concesivos: Con indicativo. Registro formal",
+    "examples": [
+      "Si bien",
+      "Si bien reconocía lo ocurrido, no asumió responsabilidades."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-528"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Nexos y conectores concesivos: Valor intensivo o ponderativo, con indicativo",
+    "examples": [
+      "Con lo que",
+      "Con lo que le rogué y no conseguí nada."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-529"
+  },
+  {
+    "level": "C1",
+    "category": "Oraciones compuestas por subordinación",
+    "subcategory": "Oraciones subordinadas adverbiales",
+    "topic": "Concesivas",
+    "description": "Nexos y conectores concesivos: Incluso si / ni siquiera Escalares. Preferencia por subjuntivo",
+    "examples": [
+      "Ni siquiera si se pusiera de rodillas le perdonaría."
+    ],
+    "regional_variants": [],
+    "id": "gram-c1-530"
+  }
+]
